@@ -1,11 +1,11 @@
 {
-  "fetched_at": "2026-11-29T11:18:44+00:00",
+  "fetched_at": "2026-11-29T19:46:42+00:00",
   "season": "2026/27",
   "preseason": false,
   "current_event": 12,
   "next_event": 13,
   "next_deadline": "2026-12-01T18:30:00Z",
-  "player_count": 674,
+  "player_count": 675,
   "teams_in_game": [
     "ARS",
     "AVL",
@@ -766,7 +766,7 @@
       "squad_max_play": 5,
       "ui_shirt_specific": false,
       "sub_positions_locked": [],
-      "element_count": 300
+      "element_count": 301
     },
     {
       "id": 4,
@@ -963,7 +963,7 @@
   "warnings": [],
   "components": {
     "build_fpl": {
-      "last_run_at": "2026-11-29T11:18:44+00:00",
+      "last_run_at": "2026-11-29T19:46:42+00:00",
       "expected_interval_minutes": 60,
       "stale_after_minutes": 120,
       "stale": false
@@ -975,19 +975,19 @@
       "stale": false
     },
     "build_player_history": {
-      "last_run_at": "2026-11-29T11:18:42+00:00",
+      "last_run_at": "2026-11-29T19:46:40+00:00",
       "expected_interval_minutes": 60,
       "stale_after_minutes": 120,
       "stale": false
     },
     "build_snapshots": {
-      "last_run_at": "2026-11-29T11:18:42+00:00",
+      "last_run_at": "2026-11-29T19:46:39+00:00",
       "expected_interval_minutes": 60,
       "stale_after_minutes": 120,
       "stale": false
     },
     "build_squad": {
-      "last_run_at": "2026-11-29T11:18:44+00:00",
+      "last_run_at": "2026-11-29T19:46:42+00:00",
       "expected_interval_minutes": 60,
       "stale_after_minutes": 120,
       "stale": false
