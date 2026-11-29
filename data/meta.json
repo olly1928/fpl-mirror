@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-29T02:53:09+00:00",
+  "fetched_at": "2026-11-29T08:42:28+00:00",
   "season": "2026/27",
   "preseason": false,
   "current_event": 12,
@@ -961,12 +961,12 @@
   },
   "stale": true,
   "warnings": [
-    "odds.csv is 18h old (built 2026-11-28T08:57:59+00:00) with the GW deadline 64h away. Anything over 12h this close to a deadline predates the team news the market moves on — re-run the Odds mirror workflow before relying on it.",
+    "odds.csv is 24h old (built 2026-11-28T08:57:59+00:00) with the GW deadline 58h away. Anything over 12h this close to a deadline predates the team news the market moves on — re-run the Odds mirror workflow before relying on it.",
     "[build_odds] STALE — last ran 2026-11-28T08:57:59+00:00, expected every 360 min"
   ],
   "components": {
     "build_fpl": {
-      "last_run_at": "2026-11-29T02:53:09+00:00",
+      "last_run_at": "2026-11-29T08:42:28+00:00",
       "expected_interval_minutes": 60,
       "stale_after_minutes": 120,
       "stale": false
@@ -978,19 +978,19 @@
       "stale": true
     },
     "build_player_history": {
-      "last_run_at": "2026-11-29T02:53:07+00:00",
+      "last_run_at": "2026-11-29T08:42:27+00:00",
       "expected_interval_minutes": 60,
       "stale_after_minutes": 120,
       "stale": false
     },
     "build_snapshots": {
-      "last_run_at": "2026-11-29T02:53:07+00:00",
+      "last_run_at": "2026-11-29T08:42:26+00:00",
       "expected_interval_minutes": 60,
       "stale_after_minutes": 120,
       "stale": false
     },
     "build_squad": {
-      "last_run_at": "2026-11-29T02:53:09+00:00",
+      "last_run_at": "2026-11-29T08:42:28+00:00",
       "expected_interval_minutes": 60,
       "stale_after_minutes": 120,
       "stale": false
