@@ -1,4 +1,4 @@
-# season=2026/27 preseason=False next_gw=13 deadline=2026-12-01T18:30:00Z players=674 fetched=2026-11-28T21:58:46+00:00
+# season=2026/27 preseason=False next_gw=13 deadline=2026-12-01T18:30:00Z players=674 fetched=2026-11-29T02:53:09+00:00
 # One row per fixture per player per stat, flattened from fixtures[].stats.
 # team_side: h=home side, a=away side. Empty until fixtures are played.
 # Unlike the other append-only files this one is rebuilt each run, so FPL's later bonus-point and stat corrections are picked up.
@@ -7768,8 +7768,8 @@ fixture_id,gw,player_id,team_side,identifier,value
 116,12,52,a,bonus,1
 116,12,591,h,bps,28
 116,12,316,h,bps,26
+116,12,305,h,bps,22
 116,12,300,h,bps,18
-116,12,305,h,bps,18
 116,12,315,h,bps,17
 116,12,267,h,bps,14
 116,12,619,h,bps,13
@@ -7784,8 +7784,8 @@ fixture_id,gw,player_id,team_side,identifier,value
 116,12,53,a,bps,39
 116,12,52,a,bps,28
 116,12,45,a,bps,24
+116,12,36,a,bps,19
 116,12,34,a,bps,18
-116,12,36,a,bps,17
 116,12,166,a,bps,16
 116,12,47,a,bps,12
 116,12,597,a,bps,8
@@ -7794,11 +7794,10 @@ fixture_id,gw,player_id,team_side,identifier,value
 116,12,582,a,bps,5
 116,12,630,a,bps,4
 116,12,46,a,bps,3
-116,12,32,a,bps,2
 116,12,618,a,bps,2
 116,12,267,h,defensive_contribution,12
-116,12,304,h,defensive_contribution,11
 116,12,315,h,defensive_contribution,11
+116,12,304,h,defensive_contribution,10
 116,12,305,h,defensive_contribution,10
 116,12,259,h,defensive_contribution,9
 116,12,619,h,defensive_contribution,8
@@ -7811,17 +7810,17 @@ fixture_id,gw,player_id,team_side,identifier,value
 116,12,640,h,defensive_contribution,1
 116,12,54,a,defensive_contribution,18
 116,12,53,a,defensive_contribution,14
-116,12,37,a,defensive_contribution,12
-116,12,47,a,defensive_contribution,12
+116,12,37,a,defensive_contribution,13
+116,12,47,a,defensive_contribution,13
 116,12,36,a,defensive_contribution,9
 116,12,45,a,defensive_contribution,5
 116,12,52,a,defensive_contribution,5
 116,12,166,a,defensive_contribution,5
 116,12,34,a,defensive_contribution,4
-116,12,32,a,defensive_contribution,2
-116,12,630,a,defensive_contribution,2
+116,12,32,a,defensive_contribution,3
 116,12,46,a,defensive_contribution,1
 116,12,618,a,defensive_contribution,1
+116,12,630,a,defensive_contribution,1
 116,12,631,a,defensive_contribution,1
 117,12,339,h,goals_scored,2
 117,12,346,h,goals_scored,1
