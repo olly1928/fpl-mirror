@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-30T09:49:55.054600+00:00",
+  "fetched_at": "2026-11-30T10:52:30.576042+00:00",
   "team_id": 790889,
   "entry_name": "Meeks Freeks",
   "manager": "Oliver Meiklejohn",
@@ -8,7 +8,7 @@
   "next_deadline": "2026-12-01T18:30:00Z",
   "preseason": false,
   "overall_points": 689,
-  "overall_rank": 2575251,
+  "overall_rank": 2657364,
   "bank": 0.3,
   "squad_value": 100.6,
   "squad_selling_value": 991,
@@ -452,8 +452,8 @@
           "entry": 5038162,
           "entry_name": "Quantum of Tzolis",
           "manager": "Ed Shropshire",
-          "event_total": 37,
-          "total": 657,
+          "event_total": 47,
+          "total": 667,
           "is_me": false
         }
       ]
@@ -502,8 +502,8 @@
           "entry": 6758481,
           "entry_name": "chilli con Cairney",
           "manager": "Joe Raven",
-          "event_total": 36,
-          "total": 554,
+          "event_total": 50,
+          "total": 568,
           "is_me": false
         }
       ]
@@ -511,7 +511,7 @@
     {
       "id": 572297,
       "name": "Box 26/27",
-      "my_rank": 14,
+      "my_rank": 15,
       "my_last_rank": 17,
       "entries": 21,
       "standings_truncated_to": null,
@@ -648,6 +648,16 @@
         },
         {
           "rank": 14,
+          "last_rank": 14,
+          "entry": 2840746,
+          "entry_name": "Matthew's Team",
+          "manager": "Matthew Evans",
+          "event_total": 47,
+          "total": 689,
+          "is_me": false
+        },
+        {
+          "rank": 15,
           "last_rank": 17,
           "entry": 790889,
           "entry_name": "Meeks Freeks",
@@ -657,43 +667,33 @@
           "is_me": true
         },
         {
-          "rank": 15,
-          "last_rank": 14,
-          "entry": 2840746,
-          "entry_name": "Matthew's Team",
-          "manager": "Matthew Evans",
-          "event_total": 45,
-          "total": 687,
-          "is_me": false
-        },
-        {
           "rank": 16,
           "last_rank": 13,
           "entry": 548815,
           "entry_name": "Sels Like TeamSpirit",
           "manager": "John Braddock",
-          "event_total": 34,
-          "total": 685,
+          "event_total": 35,
+          "total": 686,
           "is_me": false
         },
         {
           "rank": 17,
+          "last_rank": 18,
+          "entry": 5093062,
+          "entry_name": "Saf London Fc",
+          "manager": "Tony Huckle",
+          "event_total": 56,
+          "total": 664,
+          "is_me": false
+        },
+        {
+          "rank": 18,
           "last_rank": 16,
           "entry": 2527602,
           "entry_name": "Peak Roy Hodgson FC",
           "manager": "Andrew Hayes",
           "event_total": 28,
           "total": 657,
-          "is_me": false
-        },
-        {
-          "rank": 18,
-          "last_rank": 18,
-          "entry": 5093062,
-          "entry_name": "Saf London Fc",
-          "manager": "Tony Huckle",
-          "event_total": 41,
-          "total": 649,
           "is_me": false
         },
         {
@@ -722,8 +722,8 @@
           "entry": 8853128,
           "entry_name": "Jesse's Team",
           "manager": "Jesse Huling",
-          "event_total": 34,
-          "total": 516,
+          "event_total": 41,
+          "total": 523,
           "is_me": false
         }
       ]
@@ -752,8 +752,8 @@
           "entry": 5887119,
           "entry_name": "You Araujo",
           "manager": "Finn Meredith",
-          "event_total": 40,
-          "total": 724,
+          "event_total": 56,
+          "total": 740,
           "is_me": false
         },
         {
@@ -782,8 +782,8 @@
           "entry": 8668432,
           "entry_name": "MMDGAF FC",
           "manager": "Helen Maude",
-          "event_total": 45,
-          "total": 661,
+          "event_total": 52,
+          "total": 668,
           "is_me": false
         },
         {
@@ -802,8 +802,8 @@
           "entry": 7113295,
           "entry_name": "Eze does, Eze goes",
           "manager": "Gus Price",
-          "event_total": 14,
-          "total": 547,
+          "event_total": 15,
+          "total": 548,
           "is_me": false
         }
       ]
@@ -852,8 +852,8 @@
           "entry": 636134,
           "entry_name": "Hobblers 2",
           "manager": "Andrew Hasler",
-          "event_total": 35,
-          "total": 547,
+          "event_total": 36,
+          "total": 548,
           "is_me": false
         },
         {
@@ -862,8 +862,8 @@
           "entry": 6389595,
           "entry_name": "A Grand Old Team",
           "manager": "Steve Organ",
-          "event_total": 24,
-          "total": 527,
+          "event_total": 33,
+          "total": 536,
           "is_me": false
         }
       ]
