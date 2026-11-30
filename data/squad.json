@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-29T19:46:40.451844+00:00",
+  "fetched_at": "2026-11-30T01:44:08.368095+00:00",
   "team_id": 790889,
   "entry_name": "Meeks Freeks",
   "manager": "Oliver Meiklejohn",
@@ -8,12 +8,12 @@
   "next_deadline": "2026-12-01T18:30:00Z",
   "preseason": false,
   "overall_points": 689,
-  "overall_rank": 2571016,
+  "overall_rank": 2575252,
   "bank": 0.3,
   "squad_value": 100.6,
-  "squad_selling_value": 992,
+  "squad_selling_value": 991,
   "squad_market_value": 1004,
-  "available_budget": 995,
+  "available_budget": 994,
   "notes": [
     "FREE TRANSFERS: ESTIMATE ONLY — the FPL API does not expose free transfers. Derived from transfer history assuming 1 earned per gameweek, banked to a maximum of 5, with wildcard/free-hit weeks not consuming any. Confirm on the FPL site before making transfer decisions.",
     "SELLING PRICES: DERIVED, not fetched — and they are the numbers to do transfer maths with, not 'now_cost'. Purchase price comes from one of two sources, recorded per player in selling_prices[id].source: 'transfer' means element_in_cost on the most recent non-Free-Hit transfer that brought the player in, which is literally what was paid; 'initial_squad' means the player has been held since GW1 and the purchase price is bootstrap-static's now_cost minus cost_change_start, which is the GW1 price because pre-season prices are static. Selling price is then the full fall, or the purchase price plus half of any rise rounded down. 9 from a transfer record, 6 derived from the initial squad — the latter assume the player was never sold and re-bought. Free Hit transfers are excluded; wildcard transfers count.",
@@ -432,8 +432,8 @@
           "entry": 7267539,
           "entry_name": "Chilli Con Cairney",
           "manager": "Paddy Hagger",
-          "event_total": 65,
-          "total": 673,
+          "event_total": 67,
+          "total": 675,
           "is_me": false
         },
         {
@@ -632,8 +632,8 @@
           "entry": 2328199,
           "entry_name": "Super Saiyan Sarr",
           "manager": "Michael Bird",
-          "event_total": 46,
-          "total": 704,
+          "event_total": 48,
+          "total": 706,
           "is_me": false
         },
         {
@@ -692,8 +692,8 @@
           "entry": 5093062,
           "entry_name": "Saf London Fc",
           "manager": "Tony Huckle",
-          "event_total": 39,
-          "total": 647,
+          "event_total": 41,
+          "total": 649,
           "is_me": false
         },
         {
@@ -702,8 +702,8 @@
           "entry": 1335880,
           "entry_name": "The Szo Show",
           "manager": "Chris Stern",
-          "event_total": 51,
-          "total": 638,
+          "event_total": 53,
+          "total": 640,
           "is_me": false
         },
         {
@@ -933,7 +933,7 @@
       "full_name": "Jan Paul van Hecke",
       "team": "TOT",
       "pos": "DEF",
-      "now_cost": 5.2,
+      "now_cost": 5.3,
       "multiplier": 1,
       "is_captain": false,
       "is_vice_captain": false,
@@ -967,7 +967,7 @@
       "full_name": "Bryan Mbeumo",
       "team": "MUN",
       "pos": "MID",
-      "now_cost": 7.8,
+      "now_cost": 7.7,
       "multiplier": 1,
       "is_captain": false,
       "is_vice_captain": true,
@@ -1158,7 +1158,7 @@
       "suspect": false
     },
     "112": {
-      "now_cost": 52,
+      "now_cost": 53,
       "purchase": 50,
       "selling": 51,
       "source": "transfer",
@@ -1174,9 +1174,9 @@
       "suspect": false
     },
     "427": {
-      "now_cost": 78,
+      "now_cost": 77,
       "purchase": 79,
-      "selling": 78,
+      "selling": 77,
       "source": "transfer",
       "bought_event": 8,
       "suspect": false
