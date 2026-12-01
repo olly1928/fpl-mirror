@@ -1,4 +1,4 @@
-# season=2026/27 preseason=False next_gw=13 deadline=2026-12-01T18:30:00Z players=675 fetched=2026-11-30T23:51:46+00:00
+# season=2026/27 preseason=False next_gw=13 deadline=2026-12-01T18:30:00Z players=675 fetched=2026-12-01T13:27:06+00:00
 # scores/minutes_played are blank until a fixture has been played.
 # provisional_start_time=True means the kickoff time is not yet confirmed.
 gw,home,away,h_diff,a_diff,kickoff,fixture_id,finished,provisional_start_time,team_h_score,team_a_score,minutes_played

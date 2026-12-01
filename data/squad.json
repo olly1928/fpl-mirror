@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-30T23:51:45.769458+00:00",
+  "fetched_at": "2026-12-01T13:27:05.282087+00:00",
   "team_id": 790889,
   "entry_name": "Meeks Freeks",
   "manager": "Oliver Meiklejohn",
@@ -8,12 +8,12 @@
   "next_deadline": "2026-12-01T18:30:00Z",
   "preseason": false,
   "overall_points": 689,
-  "overall_rank": 2657295,
+  "overall_rank": 2657301,
   "bank": 0.3,
   "squad_value": 100.6,
-  "squad_selling_value": 991,
+  "squad_selling_value": 992,
   "squad_market_value": 1004,
-  "available_budget": 994,
+  "available_budget": 995,
   "notes": [
     "FREE TRANSFERS: ESTIMATE ONLY — the FPL API does not expose free transfers. Derived from transfer history assuming 1 earned per gameweek, banked to a maximum of 5, with wildcard/free-hit weeks not consuming any. Confirm on the FPL site before making transfer decisions.",
     "SELLING PRICES: DERIVED, not fetched — and they are the numbers to do transfer maths with, not 'now_cost'. Purchase price comes from one of two sources, recorded per player in selling_prices[id].source: 'transfer' means element_in_cost on the most recent non-Free-Hit transfer that brought the player in, which is literally what was paid; 'initial_squad' means the player has been held since GW1 and the purchase price is bootstrap-static's now_cost minus cost_change_start, which is the GW1 price because pre-season prices are static. Selling price is then the full fall, or the purchase price plus half of any rise rounded down. 9 from a transfer record, 6 derived from the initial squad — the latter assume the player was never sold and re-bought. Free Hit transfers are excluded; wildcard transfers count.",
@@ -984,7 +984,7 @@
       "full_name": "Marcus Tavernier",
       "team": "BOU",
       "pos": "MID",
-      "now_cost": 6.8,
+      "now_cost": 6.9,
       "multiplier": 1,
       "is_captain": false,
       "is_vice_captain": false,
@@ -1086,7 +1086,7 @@
       "full_name": "Morgan Rogers",
       "team": "CHE",
       "pos": "MID",
-      "now_cost": 8.3,
+      "now_cost": 8.2,
       "multiplier": 0,
       "is_captain": false,
       "is_vice_captain": false,
@@ -1182,9 +1182,9 @@
       "suspect": false
     },
     "68": {
-      "now_cost": 68,
+      "now_cost": 69,
       "purchase": 65,
-      "selling": 66,
+      "selling": 67,
       "source": "transfer",
       "bought_event": 9,
       "suspect": false
@@ -1230,7 +1230,7 @@
       "suspect": false
     },
     "40": {
-      "now_cost": 83,
+      "now_cost": 82,
       "purchase": 76,
       "selling": 79,
       "source": "transfer",
