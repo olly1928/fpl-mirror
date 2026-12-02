@@ -1,4 +1,4 @@
-# season=2026/27 preseason=False next_gw=13 deadline=2026-12-01T18:30:00Z players=675 fetched=2026-12-01T17:21:29+00:00
+# season=2026/27 preseason=False next_gw=14 deadline=2026-12-05T11:00:00Z players=675 fetched=2026-12-02T12:07:21+00:00
 # One row per fixture per player per stat, flattened from fixtures[].stats.
 # team_side: h=home side, a=away side. Empty until fixtures are played.
 # Unlike the other append-only files this one is rebuilt each run, so FPL's later bonus-point and stat corrections are picked up.
@@ -8476,3 +8476,70 @@ fixture_id,gw,player_id,team_side,identifier,value
 120,12,601,a,defensive_contribution,2
 120,12,506,a,defensive_contribution,1
 120,12,521,a,defensive_contribution,1
+125,13,194,h,goals_scored,2
+125,13,183,h,assists,1
+125,13,313,a,yellow_cards,1
+125,13,315,a,yellow_cards,1
+125,13,110,h,saves,2
+125,13,300,a,saves,6
+125,13,194,h,bonus,3
+125,13,183,h,bonus,2
+125,13,656,h,bonus,1
+125,13,194,h,bps,57
+125,13,183,h,bps,40
+125,13,656,h,bps,38
+125,13,188,h,bps,30
+125,13,173,h,bps,29
+125,13,175,h,bps,28
+125,13,110,h,bps,27
+125,13,91,h,bps,25
+125,13,184,h,bps,19
+125,13,185,h,bps,12
+125,13,186,h,bps,8
+125,13,655,h,bps,8
+125,13,104,h,bps,4
+125,13,584,h,bps,3
+125,13,599,h,bps,3
+125,13,300,a,bps,21
+125,13,619,a,bps,19
+125,13,592,a,bps,14
+125,13,267,a,bps,13
+125,13,591,a,bps,13
+125,13,315,a,bps,11
+125,13,304,a,bps,10
+125,13,318,a,bps,10
+125,13,259,a,bps,9
+125,13,571,a,bps,5
+125,13,310,a,bps,3
+125,13,320,a,bps,3
+125,13,640,a,bps,2
+125,13,305,a,bps,1
+125,13,313,a,bps,1
+125,13,316,a,bps,1
+125,13,656,h,defensive_contribution,14
+125,13,173,h,defensive_contribution,13
+125,13,183,h,defensive_contribution,13
+125,13,175,h,defensive_contribution,11
+125,13,188,h,defensive_contribution,11
+125,13,184,h,defensive_contribution,10
+125,13,91,h,defensive_contribution,9
+125,13,185,h,defensive_contribution,9
+125,13,655,h,defensive_contribution,7
+125,13,104,h,defensive_contribution,4
+125,13,194,h,defensive_contribution,3
+125,13,186,h,defensive_contribution,2
+125,13,584,h,defensive_contribution,1
+125,13,259,a,defensive_contribution,13
+125,13,304,a,defensive_contribution,11
+125,13,592,a,defensive_contribution,11
+125,13,619,a,defensive_contribution,11
+125,13,267,a,defensive_contribution,10
+125,13,305,a,defensive_contribution,5
+125,13,315,a,defensive_contribution,4
+125,13,318,a,defensive_contribution,4
+125,13,310,a,defensive_contribution,3
+125,13,591,a,defensive_contribution,3
+125,13,313,a,defensive_contribution,2
+125,13,316,a,defensive_contribution,1
+125,13,571,a,defensive_contribution,1
+125,13,640,a,defensive_contribution,1
