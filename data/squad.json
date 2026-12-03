@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-02T22:41:54.117063+00:00",
+  "fetched_at": "2026-12-03T15:28:37.824023+00:00",
   "team_id": 790889,
   "entry_name": "Meeks Freeks",
   "manager": "Oliver Meiklejohn",
@@ -8,11 +8,11 @@
   "next_deadline": "2026-12-05T11:00:00Z",
   "preseason": false,
   "overall_points": 741,
-  "overall_rank": 2249239,
+  "overall_rank": 2252768,
   "bank": 0.2,
   "squad_value": 100.7,
   "squad_selling_value": 993,
-  "squad_market_value": 1005,
+  "squad_market_value": 1006,
   "available_budget": 995,
   "notes": [
     "FREE TRANSFERS: ESTIMATE ONLY — the FPL API does not expose free transfers. Derived from transfer history assuming 1 earned per gameweek, banked to a maximum of 5, with wildcard/free-hit weeks not consuming any. Confirm on the FPL site before making transfer decisions.",
@@ -136,12 +136,12 @@
     },
     {
       "event": 13,
-      "points": 0,
-      "overall_rank": 2679995,
-      "rank": 8609590,
+      "points": 52,
+      "overall_rank": 2249242,
+      "rank": 1236545,
       "transfers": 1,
       "transfer_cost": 0,
-      "points_on_bench": 0
+      "points_on_bench": 3
     }
   ],
   "past_seasons": [
@@ -399,8 +399,8 @@
           "entry": 62697,
           "entry_name": "Cherki Dinosaurs",
           "manager": "Jamie Howson",
-          "event_total": 37,
-          "total": 828,
+          "event_total": 36,
+          "total": 827,
           "is_me": false
         },
         {
@@ -429,8 +429,8 @@
           "entry": 1868009,
           "entry_name": "No More Mr Rice Kai",
           "manager": "Anai Patel",
-          "event_total": 39,
-          "total": 807,
+          "event_total": 38,
+          "total": 806,
           "is_me": false
         },
         {
@@ -439,8 +439,8 @@
           "entry": 3886598,
           "entry_name": "Col's Trolls",
           "manager": "James Collins",
-          "event_total": 42,
-          "total": 774,
+          "event_total": 41,
+          "total": 773,
           "is_me": false
         },
         {
@@ -459,27 +459,27 @@
           "entry": 4199979,
           "entry_name": "Cold Bridge",
           "manager": "Joy Jesuthasan",
-          "event_total": 52,
-          "total": 722,
+          "event_total": 51,
+          "total": 721,
           "is_me": false
         },
         {
           "rank": 5,
-          "last_rank": 6,
-          "entry": 5038162,
-          "entry_name": "Quantum of Tzolis",
-          "manager": "Ed Shropshire",
-          "event_total": 53,
-          "total": 720,
-          "is_me": false
-        },
-        {
-          "rank": 6,
           "last_rank": 4,
           "entry": 7267539,
           "entry_name": "Chilli Con Cairney",
           "manager": "Paddy Hagger",
           "event_total": 44,
+          "total": 719,
+          "is_me": false
+        },
+        {
+          "rank": 6,
+          "last_rank": 6,
+          "entry": 5038162,
+          "entry_name": "Quantum of Tzolis",
+          "manager": "Ed Shropshire",
+          "event_total": 52,
           "total": 719,
           "is_me": false
         }
@@ -519,8 +519,8 @@
           "entry": 3822576,
           "entry_name": "Yoan Wissa Harry",
           "manager": "Matty Fairgrieve",
-          "event_total": 45,
-          "total": 674,
+          "event_total": 44,
+          "total": 673,
           "is_me": false
         },
         {
@@ -609,8 +609,8 @@
           "entry": 3820692,
           "entry_name": "somgorsi",
           "manager": "Hubert Kaźmierczak",
-          "event_total": 28,
-          "total": 769,
+          "event_total": 27,
+          "total": 768,
           "is_me": false
         },
         {
@@ -629,8 +629,8 @@
           "entry": 2583053,
           "entry_name": "Proper Team Name 2",
           "manager": "Grzesiek Martinez",
-          "event_total": 44,
-          "total": 764,
+          "event_total": 43,
+          "total": 763,
           "is_me": false
         },
         {
@@ -649,8 +649,8 @@
           "entry": 2840746,
           "entry_name": "Matthew's Team",
           "manager": "Matthew Evans",
-          "event_total": 54,
-          "total": 743,
+          "event_total": 56,
+          "total": 745,
           "is_me": false
         },
         {
@@ -709,8 +709,8 @@
           "entry": 5093062,
           "entry_name": "Saf London Fc",
           "manager": "Tony Huckle",
-          "event_total": 37,
-          "total": 701,
+          "event_total": 36,
+          "total": 700,
           "is_me": false
         },
         {
@@ -719,8 +719,8 @@
           "entry": 2527602,
           "entry_name": "Peak Roy Hodgson FC",
           "manager": "Andrew Hayes",
-          "event_total": 34,
-          "total": 691,
+          "event_total": 33,
+          "total": 690,
           "is_me": false
         },
         {
@@ -729,8 +729,8 @@
           "entry": 1335880,
           "entry_name": "The Szo Show",
           "manager": "Chris Stern",
-          "event_total": 43,
-          "total": 683,
+          "event_total": 45,
+          "total": 685,
           "is_me": false
         },
         {
@@ -749,8 +749,8 @@
           "entry": 8853128,
           "entry_name": "Jesse's Team",
           "manager": "Jesse Huling",
-          "event_total": 31,
-          "total": 554,
+          "event_total": 32,
+          "total": 555,
           "is_me": false
         }
       ]
@@ -819,8 +819,8 @@
           "entry": 2033083,
           "entry_name": "Wirtz Case Scenario",
           "manager": "Idris Jenkins",
-          "event_total": 37,
-          "total": 664,
+          "event_total": 36,
+          "total": 663,
           "is_me": false
         },
         {
@@ -829,8 +829,8 @@
           "entry": 7113295,
           "entry_name": "Eze does, Eze goes",
           "manager": "Gus Price",
-          "event_total": 22,
-          "total": 570,
+          "event_total": 21,
+          "total": 569,
           "is_me": false
         }
       ]
@@ -943,7 +943,7 @@
       "full_name": "Virgil van Dijk",
       "team": "LIV",
       "pos": "DEF",
-      "now_cost": 6.4,
+      "now_cost": 6.5,
       "multiplier": 1,
       "is_captain": false,
       "is_vice_captain": true,
@@ -1011,7 +1011,7 @@
       "full_name": "Morgan Rogers",
       "team": "CHE",
       "pos": "MID",
-      "now_cost": 8.2,
+      "now_cost": 8.1,
       "multiplier": 1,
       "is_captain": false,
       "is_vice_captain": false,
@@ -1028,7 +1028,7 @@
       "full_name": "Harvey Barnes",
       "team": "NEW",
       "pos": "MID",
-      "now_cost": 6.1,
+      "now_cost": 6.2,
       "multiplier": 1,
       "is_captain": false,
       "is_vice_captain": false,
@@ -1177,9 +1177,9 @@
       "suspect": false
     },
     "356": {
-      "now_cost": 64,
+      "now_cost": 65,
       "purchase": 65,
-      "selling": 64,
+      "selling": 65,
       "source": "initial_squad",
       "bought_event": null,
       "suspect": false
@@ -1209,15 +1209,15 @@
       "suspect": false
     },
     "40": {
-      "now_cost": 82,
+      "now_cost": 81,
       "purchase": 76,
-      "selling": 79,
+      "selling": 78,
       "source": "transfer",
       "bought_event": 4,
       "suspect": false
     },
     "453": {
-      "now_cost": 61,
+      "now_cost": 62,
       "purchase": 61,
       "selling": 61,
       "source": "transfer",
