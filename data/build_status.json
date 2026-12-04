@@ -1,18 +1,20 @@
 {
   "build_snapshots": {
-    "last_run_at": "2026-12-04T08:49:13+00:00",
+    "last_run_at": "2026-12-04T13:41:31+00:00",
     "expected_interval_minutes": 60,
     "warnings": [],
-    "last_snapshot_at": "2026-12-04T08:49:13+00:00",
+    "last_snapshot_at": "2026-12-04T13:41:31+00:00",
     "last_baseline_date": "2026-12-04",
-    "last_rows_written": 626,
+    "last_rows_written": 638,
     "current_file": "data/snapshots/2026-12.csv",
     "mode": "delta"
   },
   "build_player_history": {
-    "last_run_at": "2026-12-04T08:49:14+00:00",
+    "last_run_at": "2026-12-04T13:41:32+00:00",
     "expected_interval_minutes": 60,
-    "warnings": [],
+    "warnings": [
+      "event/13/live.stats: 4 new field(s) present in the API and not mirrored: can_auto_sub_in, can_auto_sub_out, in_dreamteam, played"
+    ],
     "captured_gameweeks": [
       1,
       2,
@@ -25,12 +27,13 @@
       9,
       10,
       11,
-      12
+      12,
+      13
     ],
-    "last_rows_written": 0
+    "last_rows_written": 677
   },
   "build_squad": {
-    "last_run_at": "2026-12-04T08:49:16+00:00",
+    "last_run_at": "2026-12-04T13:41:33+00:00",
     "expected_interval_minutes": 60,
     "warnings": [],
     "picks": 15,
@@ -40,7 +43,7 @@
     "selling_prices_confidence": "derived"
   },
   "build_fpl": {
-    "last_run_at": "2026-12-04T08:49:16+00:00",
+    "last_run_at": "2026-12-04T13:41:34+00:00",
     "expected_interval_minutes": 60,
     "warnings": [],
     "files": [

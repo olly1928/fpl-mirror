@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-04T08:49:14.455975+00:00",
+  "fetched_at": "2026-12-04T13:41:32.533142+00:00",
   "team_id": 790889,
   "entry_name": "Meeks Freeks",
   "manager": "Oliver Meiklejohn",
@@ -8,7 +8,7 @@
   "next_deadline": "2026-12-05T11:00:00Z",
   "preseason": false,
   "overall_points": 741,
-  "overall_rank": 2288154,
+  "overall_rank": 2440226,
   "bank": 0.2,
   "squad_value": 100.7,
   "squad_selling_value": 992,
@@ -137,8 +137,8 @@
     {
       "event": 13,
       "points": 52,
-      "overall_rank": 2288157,
-      "rank": 1416919,
+      "overall_rank": 2440228,
+      "rank": 2409537,
       "transfers": 1,
       "transfer_cost": 0,
       "points_on_bench": 3
@@ -399,8 +399,8 @@
           "entry": 62697,
           "entry_name": "Cherki Dinosaurs",
           "manager": "Jamie Howson",
-          "event_total": 36,
-          "total": 827,
+          "event_total": 44,
+          "total": 835,
           "is_me": false
         },
         {
@@ -429,8 +429,8 @@
           "entry": 1868009,
           "entry_name": "No More Mr Rice Kai",
           "manager": "Anai Patel",
-          "event_total": 38,
-          "total": 806,
+          "event_total": 40,
+          "total": 808,
           "is_me": false
         },
         {
@@ -455,6 +455,16 @@
         },
         {
           "rank": 4,
+          "last_rank": 4,
+          "entry": 7267539,
+          "entry_name": "Chilli Con Cairney",
+          "manager": "Paddy Hagger",
+          "event_total": 51,
+          "total": 726,
+          "is_me": false
+        },
+        {
+          "rank": 5,
           "last_rank": 5,
           "entry": 4199979,
           "entry_name": "Cold Bridge",
@@ -464,23 +474,13 @@
           "is_me": false
         },
         {
-          "rank": 5,
-          "last_rank": 4,
-          "entry": 7267539,
-          "entry_name": "Chilli Con Cairney",
-          "manager": "Paddy Hagger",
-          "event_total": 44,
-          "total": 719,
-          "is_me": false
-        },
-        {
           "rank": 6,
           "last_rank": 6,
           "entry": 5038162,
           "entry_name": "Quantum of Tzolis",
           "manager": "Ed Shropshire",
-          "event_total": 52,
-          "total": 719,
+          "event_total": 53,
+          "total": 720,
           "is_me": false
         }
       ]
@@ -509,8 +509,8 @@
           "entry": 5749977,
           "entry_name": "SEAN",
           "manager": "Sean McGonigle",
-          "event_total": 52,
-          "total": 715,
+          "event_total": 56,
+          "total": 719,
           "is_me": false
         },
         {
@@ -519,8 +519,8 @@
           "entry": 3822576,
           "entry_name": "Yoan Wissa Harry",
           "manager": "Matty Fairgrieve",
-          "event_total": 44,
-          "total": 673,
+          "event_total": 45,
+          "total": 674,
           "is_me": false
         },
         {
@@ -589,12 +589,22 @@
           "entry": 2940306,
           "entry_name": "SomeRandomName",
           "manager": "Ania ER",
-          "event_total": 47,
-          "total": 781,
+          "event_total": 48,
+          "total": 782,
           "is_me": false
         },
         {
           "rank": 6,
+          "last_rank": 5,
+          "entry": 3820692,
+          "entry_name": "somgorsi",
+          "manager": "Hubert Kaźmierczak",
+          "event_total": 38,
+          "total": 779,
+          "is_me": false
+        },
+        {
+          "rank": 7,
           "last_rank": 4,
           "entry": 5122358,
           "entry_name": "Rohan Van Pedro",
@@ -604,17 +614,27 @@
           "is_me": false
         },
         {
-          "rank": 7,
-          "last_rank": 5,
-          "entry": 3820692,
-          "entry_name": "somgorsi",
-          "manager": "Hubert Kaźmierczak",
-          "event_total": 30,
-          "total": 771,
+          "rank": 8,
+          "last_rank": 8,
+          "entry": 2583053,
+          "entry_name": "Proper Team Name 2",
+          "manager": "Grzesiek Martinez",
+          "event_total": 49,
+          "total": 769,
           "is_me": false
         },
         {
-          "rank": 8,
+          "rank": 9,
+          "last_rank": 11,
+          "entry": 2387148,
+          "entry_name": "Amadness",
+          "manager": "Michal Nowak",
+          "event_total": 55,
+          "total": 765,
+          "is_me": false
+        },
+        {
+          "rank": 10,
           "last_rank": 10,
           "entry": 5984664,
           "entry_name": "Wishing4Wigan",
@@ -624,52 +644,32 @@
           "is_me": false
         },
         {
-          "rank": 9,
-          "last_rank": 8,
-          "entry": 2583053,
-          "entry_name": "Proper Team Name 2",
-          "manager": "Grzesiek Martinez",
-          "event_total": 43,
-          "total": 763,
-          "is_me": false
-        },
-        {
-          "rank": 10,
-          "last_rank": 11,
-          "entry": 2387148,
-          "entry_name": "Amadness",
-          "manager": "Michal Nowak",
-          "event_total": 46,
-          "total": 756,
-          "is_me": false
-        },
-        {
           "rank": 11,
           "last_rank": 14,
           "entry": 2840746,
           "entry_name": "Matthew's Team",
           "manager": "Matthew Evans",
-          "event_total": 56,
-          "total": 745,
+          "event_total": 69,
+          "total": 758,
           "is_me": false
         },
         {
           "rank": 12,
+          "last_rank": 16,
+          "entry": 548815,
+          "entry_name": "Sels Like TeamSpirit",
+          "manager": "John Braddock",
+          "event_total": 58,
+          "total": 744,
+          "is_me": false
+        },
+        {
+          "rank": 13,
           "last_rank": 13,
           "entry": 4780428,
           "entry_name": "Viva Les Vegas",
           "manager": "James Davies",
           "event_total": 41,
-          "total": 743,
-          "is_me": false
-        },
-        {
-          "rank": 13,
-          "last_rank": 16,
-          "entry": 548815,
-          "entry_name": "Sels Like TeamSpirit",
-          "manager": "John Braddock",
-          "event_total": 57,
           "total": 743,
           "is_me": false
         },
@@ -699,8 +699,8 @@
           "entry": 687538,
           "entry_name": "week_foot_11",
           "manager": "Samip Thakkar",
-          "event_total": 25,
-          "total": 737,
+          "event_total": 27,
+          "total": 739,
           "is_me": false
         },
         {
@@ -709,8 +709,8 @@
           "entry": 5093062,
           "entry_name": "Saf London Fc",
           "manager": "Tony Huckle",
-          "event_total": 36,
-          "total": 700,
+          "event_total": 41,
+          "total": 705,
           "is_me": false
         },
         {
@@ -719,8 +719,8 @@
           "entry": 2527602,
           "entry_name": "Peak Roy Hodgson FC",
           "manager": "Andrew Hayes",
-          "event_total": 33,
-          "total": 690,
+          "event_total": 38,
+          "total": 695,
           "is_me": false
         },
         {
@@ -729,8 +729,8 @@
           "entry": 1335880,
           "entry_name": "The Szo Show",
           "manager": "Chris Stern",
-          "event_total": 48,
-          "total": 688,
+          "event_total": 53,
+          "total": 693,
           "is_me": false
         },
         {
@@ -739,8 +739,8 @@
           "entry": 6423433,
           "entry_name": "Real Contenders",
           "manager": "Anthony Prior",
-          "event_total": 51,
-          "total": 654,
+          "event_total": 54,
+          "total": 657,
           "is_me": false
         },
         {
@@ -749,8 +749,8 @@
           "entry": 8853128,
           "entry_name": "Jesse's Team",
           "manager": "Jesse Huling",
-          "event_total": 32,
-          "total": 555,
+          "event_total": 36,
+          "total": 559,
           "is_me": false
         }
       ]
@@ -779,8 +779,8 @@
           "entry": 5887119,
           "entry_name": "You Araujo",
           "manager": "Finn Meredith",
-          "event_total": 33,
-          "total": 773,
+          "event_total": 43,
+          "total": 783,
           "is_me": false
         },
         {
@@ -789,8 +789,8 @@
           "entry": 1732178,
           "entry_name": "(Haa)Land Rover",
           "manager": "Joe Meiklejohn",
-          "event_total": 36,
-          "total": 743,
+          "event_total": 43,
+          "total": 750,
           "is_me": false
         },
         {
@@ -809,8 +809,8 @@
           "entry": 8668432,
           "entry_name": "MMDGAF FC",
           "manager": "Helen Maude",
-          "event_total": 44,
-          "total": 712,
+          "event_total": 50,
+          "total": 718,
           "is_me": false
         },
         {
@@ -819,8 +819,8 @@
           "entry": 2033083,
           "entry_name": "Wirtz Case Scenario",
           "manager": "Idris Jenkins",
-          "event_total": 36,
-          "total": 663,
+          "event_total": 37,
+          "total": 664,
           "is_me": false
         },
         {
@@ -829,8 +829,8 @@
           "entry": 7113295,
           "entry_name": "Eze does, Eze goes",
           "manager": "Gus Price",
-          "event_total": 21,
-          "total": 569,
+          "event_total": 34,
+          "total": 582,
           "is_me": false
         }
       ]
@@ -859,8 +859,8 @@
           "entry": 1732178,
           "entry_name": "(Haa)Land Rover",
           "manager": "Joe Meiklejohn",
-          "event_total": 36,
-          "total": 743,
+          "event_total": 43,
+          "total": 750,
           "is_me": false
         },
         {
@@ -889,8 +889,8 @@
           "entry": 6389595,
           "entry_name": "A Grand Old Team",
           "manager": "Steve Organ",
-          "event_total": 17,
-          "total": 553,
+          "event_total": 21,
+          "total": 557,
           "is_me": false
         }
       ]
