@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-03T15:28:39+00:00",
+  "fetched_at": "2026-12-04T01:58:33+00:00",
   "season": "2026/27",
   "preseason": false,
   "current_event": 13,
@@ -388,8 +388,8 @@
       "data_checked": false,
       "is_current": true,
       "is_next": false,
-      "average_entry_score": 38,
-      "highest_score": 110,
+      "average_entry_score": 39,
+      "highest_score": 111,
       "most_captained": 411,
       "most_selected": 411,
       "chip_plays": [
@@ -976,11 +976,14 @@
     ],
     "timezone": "UTC"
   },
-  "stale": false,
-  "warnings": [],
+  "stale": true,
+  "warnings": [
+    "odds.csv is 17h old (built 2026-12-03T09:11:49+00:00) with the GW deadline 33h away. Anything over 12h this close to a deadline predates the team news the market moves on — re-run the Odds mirror workflow before relying on it.",
+    "[build_odds] STALE — last ran 2026-12-03T09:11:49+00:00, expected every 360 min"
+  ],
   "components": {
     "build_fpl": {
-      "last_run_at": "2026-12-03T15:28:39+00:00",
+      "last_run_at": "2026-12-04T01:58:33+00:00",
       "expected_interval_minutes": 60,
       "stale_after_minutes": 120,
       "stale": false
@@ -989,22 +992,22 @@
       "last_run_at": "2026-12-03T09:11:49+00:00",
       "expected_interval_minutes": 360,
       "stale_after_minutes": 720,
-      "stale": false
+      "stale": true
     },
     "build_player_history": {
-      "last_run_at": "2026-12-03T15:28:37+00:00",
+      "last_run_at": "2026-12-04T01:58:31+00:00",
       "expected_interval_minutes": 60,
       "stale_after_minutes": 120,
       "stale": false
     },
     "build_snapshots": {
-      "last_run_at": "2026-12-03T15:28:37+00:00",
+      "last_run_at": "2026-12-04T01:58:30+00:00",
       "expected_interval_minutes": 60,
       "stale_after_minutes": 120,
       "stale": false
     },
     "build_squad": {
-      "last_run_at": "2026-12-03T15:28:39+00:00",
+      "last_run_at": "2026-12-04T01:58:33+00:00",
       "expected_interval_minutes": 60,
       "stale_after_minutes": 120,
       "stale": false
