@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-04T13:41:34+00:00",
+  "fetched_at": "2026-12-04T17:36:32+00:00",
   "season": "2026/27",
   "preseason": false,
   "current_event": 13,
@@ -977,12 +977,10 @@
     "timezone": "UTC"
   },
   "stale": false,
-  "warnings": [
-    "[build_player_history] event/13/live.stats: 4 new field(s) present in the API and not mirrored: can_auto_sub_in, can_auto_sub_out, in_dreamteam, played"
-  ],
+  "warnings": [],
   "components": {
     "build_fpl": {
-      "last_run_at": "2026-12-04T13:41:34+00:00",
+      "last_run_at": "2026-12-04T17:36:32+00:00",
       "expected_interval_minutes": 60,
       "stale_after_minutes": 120,
       "stale": false
@@ -994,19 +992,19 @@
       "stale": false
     },
     "build_player_history": {
-      "last_run_at": "2026-12-04T13:41:32+00:00",
+      "last_run_at": "2026-12-04T17:36:30+00:00",
       "expected_interval_minutes": 60,
       "stale_after_minutes": 120,
       "stale": false
     },
     "build_snapshots": {
-      "last_run_at": "2026-12-04T13:41:31+00:00",
+      "last_run_at": "2026-12-04T17:36:30+00:00",
       "expected_interval_minutes": 60,
       "stale_after_minutes": 120,
       "stale": false
     },
     "build_squad": {
-      "last_run_at": "2026-12-04T13:41:33+00:00",
+      "last_run_at": "2026-12-04T17:36:32+00:00",
       "expected_interval_minutes": 60,
       "stale_after_minutes": 120,
       "stale": false
