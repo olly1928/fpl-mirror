@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-04T17:36:30.995334+00:00",
+  "fetched_at": "2026-12-05T00:26:22.440557+00:00",
   "team_id": 790889,
   "entry_name": "Meeks Freeks",
   "manager": "Oliver Meiklejohn",
@@ -11,9 +11,9 @@
   "overall_rank": 2440221,
   "bank": 0.2,
   "squad_value": 100.7,
-  "squad_selling_value": 992,
-  "squad_market_value": 1005,
-  "available_budget": 994,
+  "squad_selling_value": 995,
+  "squad_market_value": 1009,
+  "available_budget": 997,
   "notes": [
     "FREE TRANSFERS: ESTIMATE ONLY — the FPL API does not expose free transfers. Derived from transfer history assuming 1 earned per gameweek, banked to a maximum of 5, with wildcard/free-hit weeks not consuming any. Confirm on the FPL site before making transfer decisions.",
     "SELLING PRICES: DERIVED, not fetched — and they are the numbers to do transfer maths with, not 'now_cost'. Purchase price comes from one of two sources, recorded per player in selling_prices[id].source: 'transfer' means element_in_cost on the most recent non-Free-Hit transfer that brought the player in, which is literally what was paid; 'initial_squad' means the player has been held since GW1 and the purchase price is bootstrap-static's now_cost minus cost_change_start, which is the GW1 price because pre-season prices are static. Selling price is then the full fall, or the purchase price plus half of any rise rounded down. 9 from a transfer record, 6 derived from the initial squad — the latter assume the player was never sold and re-bought. Free Hit transfers are excluded; wildcard transfers count.",
@@ -926,7 +926,7 @@
       "full_name": "Gabriel dos Santos Magalhães",
       "team": "ARS",
       "pos": "DEF",
-      "now_cost": 8.1,
+      "now_cost": 8.2,
       "multiplier": 1,
       "is_captain": false,
       "is_vice_captain": false,
@@ -994,7 +994,7 @@
       "full_name": "Marcus Tavernier",
       "team": "BOU",
       "pos": "MID",
-      "now_cost": 6.9,
+      "now_cost": 7.0,
       "multiplier": 1,
       "is_captain": false,
       "is_vice_captain": false,
@@ -1028,7 +1028,7 @@
       "full_name": "Harvey Barnes",
       "team": "NEW",
       "pos": "MID",
-      "now_cost": 6.2,
+      "now_cost": 6.3,
       "multiplier": 1,
       "is_captain": false,
       "is_vice_captain": false,
@@ -1079,7 +1079,7 @@
       "full_name": "Dominic Calvert-Lewin",
       "team": "LEE",
       "pos": "FWD",
-      "now_cost": 6.1,
+      "now_cost": 6.2,
       "multiplier": 1,
       "is_captain": false,
       "is_vice_captain": false,
@@ -1169,9 +1169,9 @@
       "suspect": false
     },
     "4": {
-      "now_cost": 81,
+      "now_cost": 82,
       "purchase": 80,
-      "selling": 80,
+      "selling": 81,
       "source": "initial_squad",
       "bought_event": null,
       "suspect": false
@@ -1201,7 +1201,7 @@
       "suspect": false
     },
     "68": {
-      "now_cost": 69,
+      "now_cost": 70,
       "purchase": 65,
       "selling": 67,
       "source": "transfer",
@@ -1217,9 +1217,9 @@
       "suspect": false
     },
     "453": {
-      "now_cost": 62,
+      "now_cost": 63,
       "purchase": 61,
-      "selling": 61,
+      "selling": 62,
       "source": "transfer",
       "bought_event": 13,
       "suspect": false
@@ -1241,9 +1241,9 @@
       "suspect": false
     },
     "346": {
-      "now_cost": 61,
+      "now_cost": 62,
       "purchase": 60,
-      "selling": 60,
+      "selling": 61,
       "source": "initial_squad",
       "bought_event": null,
       "suspect": false
