@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-12-05T08:59:47+00:00",
+  "fetched_at": "2026-12-05T17:38:58+00:00",
   "season": "2026/27",
   "preseason": false,
-  "current_event": 13,
-  "next_event": 14,
-  "next_deadline": "2026-12-05T11:00:00Z",
+  "current_event": 14,
+  "next_event": 15,
+  "next_deadline": "2026-12-12T13:30:00Z",
   "player_count": 677,
   "teams_in_game": [
     "ARS",
@@ -386,7 +386,7 @@
       "deadline_time": "2026-12-01T18:30:00Z",
       "finished": true,
       "data_checked": true,
-      "is_current": true,
+      "is_current": false,
       "is_next": false,
       "average_entry_score": 43,
       "highest_score": 111,
@@ -416,13 +416,30 @@
       "deadline_time": "2026-12-05T11:00:00Z",
       "finished": false,
       "data_checked": false,
-      "is_current": false,
-      "is_next": true,
+      "is_current": true,
+      "is_next": false,
       "average_entry_score": 0,
       "highest_score": null,
-      "most_captained": null,
-      "most_selected": null,
-      "chip_plays": []
+      "most_captained": 411,
+      "most_selected": 411,
+      "chip_plays": [
+        {
+          "chip_name": "bboost",
+          "num_played": 211196
+        },
+        {
+          "chip_name": "freehit",
+          "num_played": 238783
+        },
+        {
+          "chip_name": "wildcard",
+          "num_played": 84995
+        },
+        {
+          "chip_name": "3xc",
+          "num_played": 93306
+        }
+      ]
     },
     {
       "id": 15,
@@ -430,7 +447,7 @@
       "finished": false,
       "data_checked": false,
       "is_current": false,
-      "is_next": false,
+      "is_next": true,
       "average_entry_score": 0,
       "highest_score": null,
       "most_captained": null,
@@ -980,7 +997,7 @@
   "warnings": [],
   "components": {
     "build_fpl": {
-      "last_run_at": "2026-12-05T08:59:47+00:00",
+      "last_run_at": "2026-12-05T17:38:58+00:00",
       "expected_interval_minutes": 60,
       "stale_after_minutes": 120,
       "stale": false
@@ -992,19 +1009,19 @@
       "stale": false
     },
     "build_player_history": {
-      "last_run_at": "2026-12-05T08:59:45+00:00",
+      "last_run_at": "2026-12-05T17:38:57+00:00",
       "expected_interval_minutes": 60,
       "stale_after_minutes": 120,
       "stale": false
     },
     "build_snapshots": {
-      "last_run_at": "2026-12-05T08:59:45+00:00",
+      "last_run_at": "2026-12-05T17:38:57+00:00",
       "expected_interval_minutes": 60,
       "stale_after_minutes": 120,
       "stale": false
     },
     "build_squad": {
-      "last_run_at": "2026-12-05T08:59:47+00:00",
+      "last_run_at": "2026-12-05T17:38:58+00:00",
       "expected_interval_minutes": 60,
       "stale_after_minutes": 120,
       "stale": false
@@ -1045,6 +1062,5 @@
     "teams.csv: columns named derived_* are computed by this mirror from the finished fixtures in fixtures.csv. Everything else in that file is mirrored verbatim from FPL. Use derived_played/win/draw/loss/points for the league table — FPL sends its own copies of those as zero all season long. FPL's 'position' is the exception and is live; the derived table is cross-checked against it every run and warns here on disagreement.",
     "stale is true when any component has gone longer than twice its expected refresh interval without running. Check components{} for which one.",
     "CACHE CHECK: every CSV in this mirror carries 'fetched=<timestamp>' in its first comment line, and it is always identical to this file's fetched_at within a single build. If they disagree, one of the two was served from a cache rather than being genuinely out of date — raw.githubusercontent.com caches per-path, so meta.json can lag while players.csv is current. Refetch with a cache-busting query string before concluding the mirror is stale."
-  ],
-  "components_refreshed_at": "2026-12-05T09:13:48+00:00"
+  ]
 }
