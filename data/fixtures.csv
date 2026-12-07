@@ -1,4 +1,4 @@
-# season=2026/27 preseason=False next_gw=15 deadline=2026-12-12T13:30:00Z players=679 fetched=2026-12-07T03:55:37+00:00
+# season=2026/27 preseason=False next_gw=15 deadline=2026-12-12T13:30:00Z players=679 fetched=2026-12-07T09:48:01+00:00
 # scores/minutes_played are blank until a fixture has been played.
 # provisional_start_time=True means the kickoff time is not yet confirmed.
 gw,home,away,h_diff,a_diff,kickoff,fixture_id,finished,provisional_start_time,team_h_score,team_a_score,minutes_played
@@ -132,16 +132,16 @@ gw,home,away,h_diff,a_diff,kickoff,fixture_id,finished,provisional_start_time,te
 13,BRE,ARS,4,4,2026-12-02,123,True,False,1,1,90
 13,NEW,MUN,3,3,2026-12-02,129,True,False,2,1,90
 13,TOT,FUL,2,3,2026-12-03,130,True,False,1,1,90
-14,CHE,LIV,4,4,2026-12-05,134,False,False,3,0,90
-14,AVL,CRY,2,3,2026-12-05,131,False,False,3,3,90
-14,BOU,HUL,2,4,2026-12-05,132,False,False,0,2,90
-14,LEE,IPS,2,3,2026-12-05,136,False,False,2,1,90
-14,MUN,COV,2,3,2026-12-05,137,False,False,3,1,90
-14,NFO,BHA,4,2,2026-12-05,139,False,False,0,0,90
-14,BRE,MCI,4,4,2026-12-05,133,False,False,1,1,90
-14,EVE,FUL,2,3,2026-12-06,135,False,False,2,2,90
-14,NEW,SUN,2,3,2026-12-06,138,False,False,0,1,90
-14,TOT,ARS,4,3,2026-12-06,140,False,False,1,1,90
+14,CHE,LIV,4,4,2026-12-05,134,True,False,3,0,90
+14,AVL,CRY,2,3,2026-12-05,131,True,False,3,3,90
+14,BOU,HUL,2,4,2026-12-05,132,True,False,0,2,90
+14,LEE,IPS,2,3,2026-12-05,136,True,False,2,1,90
+14,MUN,COV,2,3,2026-12-05,137,True,False,3,1,90
+14,NFO,BHA,4,2,2026-12-05,139,True,False,0,0,90
+14,BRE,MCI,4,4,2026-12-05,133,True,False,1,1,90
+14,EVE,FUL,2,3,2026-12-06,135,True,False,2,2,90
+14,NEW,SUN,2,3,2026-12-06,138,True,False,0,1,90
+14,TOT,ARS,4,3,2026-12-06,140,True,False,1,1,90
 15,FUL,BRE,3,3,2026-12-12,145,False,False,,,0
 15,IPS,NEW,3,2,2026-12-12,147,False,False,,,0
 15,LIV,LEE,3,4,2026-12-12,148,False,False,,,0
