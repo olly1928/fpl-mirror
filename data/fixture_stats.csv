@@ -1,4 +1,4 @@
-# season=2026/27 preseason=False next_gw=15 deadline=2026-12-12T13:30:00Z players=679 fetched=2026-12-06T22:16:10+00:00
+# season=2026/27 preseason=False next_gw=15 deadline=2026-12-12T13:30:00Z players=679 fetched=2026-12-07T03:55:37+00:00
 # One row per fixture per player per stat, flattened from fixtures[].stats.
 # team_side: h=home side, a=away side. Empty until fixtures are played.
 # Unlike the other append-only files this one is rebuilt each run, so FPL's later bonus-point and stat corrections are picked up.
@@ -9821,27 +9821,27 @@ fixture_id,gw,player_id,team_side,identifier,value
 140,14,512,h,bonus,3
 140,14,4,a,bonus,2
 140,14,13,a,bonus,2
-140,14,512,h,bps,29
+140,14,512,h,bps,30
 140,14,502,h,bps,26
-140,14,496,h,bps,12
-140,14,503,h,bps,12
+140,14,516,h,bps,14
+140,14,496,h,bps,13
+140,14,503,h,bps,13
 140,14,601,h,bps,12
 140,14,455,h,bps,11
 140,14,112,h,bps,10
-140,14,516,h,bps,10
 140,14,515,h,bps,8
-140,14,526,h,bps,6
 140,14,520,h,bps,5
+140,14,526,h,bps,5
 140,14,401,h,bps,4
-140,14,499,h,bps,4
 140,14,521,h,bps,3
+140,14,499,h,bps,2
 140,14,522,h,bps,2
 140,14,4,a,bps,27
 140,14,13,a,bps,27
 140,14,14,a,bps,23
+140,14,31,a,bps,15
 140,14,1,a,bps,14
-140,14,31,a,bps,13
-140,14,5,a,bps,12
+140,14,5,a,bps,14
 140,14,15,a,bps,12
 140,14,452,a,bps,11
 140,14,16,a,bps,10
@@ -9852,13 +9852,13 @@ fixture_id,gw,player_id,team_side,identifier,value
 140,14,8,a,bps,4
 140,14,7,a,bps,3
 140,14,25,a,bps,2
-140,14,516,h,defensive_contribution,14
+140,14,516,h,defensive_contribution,15
 140,14,455,h,defensive_contribution,10
+140,14,512,h,defensive_contribution,9
 140,14,112,h,defensive_contribution,8
-140,14,512,h,defensive_contribution,8
 140,14,502,h,defensive_contribution,7
+140,14,503,h,defensive_contribution,7
 140,14,601,h,defensive_contribution,7
-140,14,503,h,defensive_contribution,6
 140,14,526,h,defensive_contribution,5
 140,14,499,h,defensive_contribution,4
 140,14,515,h,defensive_contribution,3
@@ -9869,9 +9869,9 @@ fixture_id,gw,player_id,team_side,identifier,value
 140,14,4,a,defensive_contribution,8
 140,14,5,a,defensive_contribution,7
 140,14,452,a,defensive_contribution,7
+140,14,9,a,defensive_contribution,5
 140,14,17,a,defensive_contribution,5
 140,14,8,a,defensive_contribution,4
-140,14,9,a,defensive_contribution,4
 140,14,16,a,defensive_contribution,4
 140,14,25,a,defensive_contribution,2
 140,14,7,a,defensive_contribution,1
