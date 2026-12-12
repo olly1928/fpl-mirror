@@ -1,16 +1,16 @@
 {
   "build_snapshots": {
-    "last_run_at": "2026-12-12T04:54:22+00:00",
+    "last_run_at": "2026-12-12T11:30:08+00:00",
     "expected_interval_minutes": 60,
     "warnings": [],
-    "last_snapshot_at": "2026-12-12T04:54:22+00:00",
+    "last_snapshot_at": "2026-12-12T11:30:08+00:00",
     "last_baseline_date": "2026-12-12",
-    "last_rows_written": 679,
+    "last_rows_written": 643,
     "current_file": "data/snapshots/2026-12.csv",
     "mode": "delta"
   },
   "build_player_history": {
-    "last_run_at": "2026-12-12T04:54:22+00:00",
+    "last_run_at": "2026-12-12T11:30:08+00:00",
     "expected_interval_minutes": 60,
     "warnings": [],
     "captured_gameweeks": [
@@ -32,7 +32,7 @@
     "last_rows_written": 0
   },
   "build_squad": {
-    "last_run_at": "2026-12-12T04:54:24+00:00",
+    "last_run_at": "2026-12-12T11:30:10+00:00",
     "expected_interval_minutes": 60,
     "warnings": [],
     "picks": 15,
@@ -42,11 +42,9 @@
     "selling_prices_confidence": "derived"
   },
   "build_fpl": {
-    "last_run_at": "2026-12-12T04:54:25+00:00",
+    "last_run_at": "2026-12-12T11:30:10+00:00",
     "expected_interval_minutes": 60,
-    "warnings": [
-      "odds.csv is 12h old (built 2026-12-11T16:33:00+00:00) with the GW deadline 9h away. Anything over 12h this close to a deadline predates the team news the market moves on — re-run the Odds mirror workflow before relying on it."
-    ],
+    "warnings": [],
     "files": [
       "players.csv",
       "teams.csv",
