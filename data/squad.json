@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-11T16:21:54.714456+00:00",
+  "fetched_at": "2026-12-12T04:54:23.631310+00:00",
   "team_id": 790889,
   "entry_name": "Meeks Freeks",
   "manager": "Oliver Meiklejohn",
@@ -8,12 +8,12 @@
   "next_deadline": "2026-12-12T13:30:00Z",
   "preseason": false,
   "overall_points": 808,
-  "overall_rank": 1702495,
+  "overall_rank": 1702494,
   "bank": 0.1,
   "squad_value": 100.8,
-  "squad_selling_value": 996,
-  "squad_market_value": 1012,
-  "available_budget": 997,
+  "squad_selling_value": 995,
+  "squad_market_value": 1011,
+  "available_budget": 996,
   "notes": [
     "FREE TRANSFERS: ESTIMATE ONLY — the FPL API does not expose free transfers. Derived from transfer history assuming 1 earned per gameweek, banked to a maximum of 5, with wildcard/free-hit weeks not consuming any. Confirm on the FPL site before making transfer decisions.",
     "SELLING PRICES: DERIVED, not fetched — and they are the numbers to do transfer maths with, not 'now_cost'. Purchase price comes from one of two sources, recorded per player in selling_prices[id].source: 'transfer' means element_in_cost on the most recent non-Free-Hit transfer that brought the player in, which is literally what was paid; 'initial_squad' means the player has been held since GW1 and the purchase price is bootstrap-static's now_cost minus cost_change_start, which is the GW1 price because pre-season prices are static. Selling price is then the full fall, or the purchase price plus half of any rise rounded down. 9 from a transfer record, 6 derived from the initial squad — the latter assume the player was never sold and re-bought. Free Hit transfers are excluded; wildcard transfers count.",
@@ -1004,7 +1004,7 @@
       "full_name": "Bryan Mbeumo",
       "team": "MUN",
       "pos": "MID",
-      "now_cost": 7.7,
+      "now_cost": 7.6,
       "multiplier": 1,
       "is_captain": false,
       "is_vice_captain": false,
@@ -1181,7 +1181,7 @@
       "status": "i",
       "status_meaning": "injured",
       "chance_of_playing_next_round": 0,
-      "news": "Knee injury - Expected back 13 Dec"
+      "news": "Knee injury - Unknown return date"
     }
   ],
   "captain": "Calvert-Lewin",
@@ -1220,9 +1220,9 @@
       "suspect": false
     },
     "427": {
-      "now_cost": 77,
+      "now_cost": 76,
       "purchase": 79,
-      "selling": 77,
+      "selling": 76,
       "source": "transfer",
       "bought_event": 8,
       "suspect": false
