@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-14T15:36:44+00:00",
+  "fetched_at": "2026-12-15T12:22:30+00:00",
   "season": "2026/27",
   "preseason": false,
   "current_event": 15,
@@ -444,12 +444,12 @@
     {
       "id": 15,
       "deadline_time": "2026-12-12T13:30:00Z",
-      "finished": false,
-      "data_checked": false,
+      "finished": true,
+      "data_checked": true,
       "is_current": true,
       "is_next": false,
-      "average_entry_score": 50,
-      "highest_score": 140,
+      "average_entry_score": 55,
+      "highest_score": 145,
       "most_captained": 411,
       "most_selected": 411,
       "chip_plays": [
@@ -1010,11 +1010,15 @@
     ],
     "timezone": "UTC"
   },
-  "stale": false,
-  "warnings": [],
+  "stale": true,
+  "warnings": [
+    "[build_player_history] event/15/live.stats: 4 new field(s) present in the API and not mirrored: can_auto_sub_in, can_auto_sub_out, in_dreamteam, played",
+    "[build_odds] STALE — last ran 2026-12-14T15:49:22+00:00, expected every 360 min",
+    "[build_squad] STALE — last ran 2026-12-14T15:36:44+00:00, expected every 60 min"
+  ],
   "components": {
     "build_fpl": {
-      "last_run_at": "2026-12-14T15:36:44+00:00",
+      "last_run_at": "2026-12-15T12:22:30+00:00",
       "expected_interval_minutes": 60,
       "stale_after_minutes": 120,
       "stale": false
@@ -1023,16 +1027,16 @@
       "last_run_at": "2026-12-14T15:49:22+00:00",
       "expected_interval_minutes": 360,
       "stale_after_minutes": 720,
-      "stale": false
+      "stale": true
     },
     "build_player_history": {
-      "last_run_at": "2026-12-14T15:36:42+00:00",
+      "last_run_at": "2026-12-15T12:21:56+00:00",
       "expected_interval_minutes": 60,
       "stale_after_minutes": 120,
       "stale": false
     },
     "build_snapshots": {
-      "last_run_at": "2026-12-14T15:36:42+00:00",
+      "last_run_at": "2026-12-15T12:21:56+00:00",
       "expected_interval_minutes": 60,
       "stale_after_minutes": 120,
       "stale": false
@@ -1041,7 +1045,7 @@
       "last_run_at": "2026-12-14T15:36:44+00:00",
       "expected_interval_minutes": 60,
       "stale_after_minutes": 120,
-      "stale": false
+      "stale": true
     }
   },
   "known_empty": [
@@ -1079,6 +1083,5 @@
     "teams.csv: columns named derived_* are computed by this mirror from the finished fixtures in fixtures.csv. Everything else in that file is mirrored verbatim from FPL. Use derived_played/win/draw/loss/points for the league table — FPL sends its own copies of those as zero all season long. FPL's 'position' is the exception and is live; the derived table is cross-checked against it every run and warns here on disagreement.",
     "stale is true when any component has gone longer than twice its expected refresh interval without running. Check components{} for which one.",
     "CACHE CHECK: every CSV in this mirror carries 'fetched=<timestamp>' in its first comment line, and it is always identical to this file's fetched_at within a single build. If they disagree, one of the two was served from a cache rather than being genuinely out of date — raw.githubusercontent.com caches per-path, so meta.json can lag while players.csv is current. Refetch with a cache-busting query string before concluding the mirror is stale."
-  ],
-  "components_refreshed_at": "2026-12-14T15:49:22+00:00"
+  ]
 }
