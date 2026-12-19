@@ -1,4 +1,4 @@
-# season=2026/27 preseason=False next_gw=17 deadline=2026-12-26T11:00:00Z players=683 fetched=2026-12-19T19:27:31+00:00
+# season=2026/27 preseason=False next_gw=17 deadline=2026-12-26T11:00:00Z players=683 fetched=2026-12-19T22:41:00+00:00
 # One row per fixture per player per stat, flattened from fixtures[].stats.
 # team_side: h=home side, a=away side. Empty until fixtures are played.
 # Unlike the other append-only files this one is rebuilt each run, so FPL's later bonus-point and stat corrections are picked up.
@@ -10581,17 +10581,18 @@ fixture_id,gw,player_id,team_side,identifier,value
 152,16,575,a,yellow_cards,1
 152,16,57,h,saves,2
 152,16,110,a,saves,6
+152,16,73,h,bonus,2
 152,16,566,h,bonus,2
 152,16,188,a,bonus,3
 152,16,185,a,bonus,2
+152,16,73,h,bps,24
 152,16,566,h,bps,24
 152,16,64,h,bps,23
-152,16,73,h,bps,23
+152,16,70,h,bps,23
 152,16,60,h,bps,21
-152,16,70,h,bps,21
 152,16,68,h,bps,16
-152,16,61,h,bps,14
 152,16,77,h,bps,14
+152,16,61,h,bps,13
 152,16,69,h,bps,13
 152,16,57,h,bps,11
 152,16,78,h,bps,9
@@ -10607,16 +10608,16 @@ fixture_id,gw,player_id,team_side,identifier,value
 152,16,656,a,bps,12
 152,16,183,a,bps,11
 152,16,91,a,bps,10
-152,16,173,a,bps,8
+152,16,173,a,bps,10
 152,16,175,a,bps,5
+152,16,194,a,bps,5
 152,16,104,a,bps,4
-152,16,194,a,bps,4
-152,16,599,a,bps,4
 152,16,182,a,bps,3
+152,16,599,a,bps,3
 152,16,655,a,bps,3
 152,16,73,h,defensive_contribution,17
 152,16,69,h,defensive_contribution,7
-152,16,61,h,defensive_contribution,5
+152,16,61,h,defensive_contribution,6
 152,16,566,h,defensive_contribution,5
 152,16,60,h,defensive_contribution,4
 152,16,68,h,defensive_contribution,4
@@ -10629,7 +10630,7 @@ fixture_id,gw,player_id,team_side,identifier,value
 152,16,67,h,defensive_contribution,1
 152,16,71,h,defensive_contribution,1
 152,16,74,h,defensive_contribution,1
-152,16,173,a,defensive_contribution,18
+152,16,173,a,defensive_contribution,19
 152,16,91,a,defensive_contribution,14
 152,16,188,a,defensive_contribution,12
 152,16,584,a,defensive_contribution,12
@@ -10741,9 +10742,9 @@ fixture_id,gw,player_id,team_side,identifier,value
 156,16,330,h,bps,28
 156,16,332,h,bps,25
 156,16,385,h,bps,25
+156,16,598,h,bps,25
 156,16,260,h,bps,24
 156,16,334,h,bps,23
-156,16,598,h,bps,23
 156,16,331,h,bps,20
 156,16,345,h,bps,16
 156,16,338,h,bps,13
@@ -10753,18 +10754,18 @@ fixture_id,gw,player_id,team_side,identifier,value
 156,16,648,h,bps,3
 156,16,335,h,bps,1
 156,16,250,a,bps,19
-156,16,266,a,bps,13
-156,16,580,a,bps,11
+156,16,580,a,bps,12
+156,16,266,a,bps,11
 156,16,265,a,bps,10
-156,16,257,a,bps,9
+156,16,257,a,bps,8
 156,16,650,a,bps,8
 156,16,261,a,bps,7
 156,16,271,a,bps,6
 156,16,626,a,bps,6
 156,16,258,a,bps,5
 156,16,263,a,bps,4
+156,16,569,a,bps,4
 156,16,636,a,bps,4
-156,16,569,a,bps,3
 156,16,256,a,bps,-3
 156,16,253,a,bps,-6
 156,16,254,a,bps,-16
@@ -10779,22 +10780,21 @@ fixture_id,gw,player_id,team_side,identifier,value
 156,16,346,h,defensive_contribution,3
 156,16,331,h,defensive_contribution,2
 156,16,343,h,defensive_contribution,2
-156,16,641,h,defensive_contribution,1
+156,16,641,h,defensive_contribution,2
 156,16,648,h,defensive_contribution,1
 156,16,265,a,defensive_contribution,11
 156,16,257,a,defensive_contribution,10
 156,16,256,a,defensive_contribution,9
 156,16,580,a,defensive_contribution,8
-156,16,650,a,defensive_contribution,7
+156,16,650,a,defensive_contribution,8
+156,16,254,a,defensive_contribution,5
 156,16,253,a,defensive_contribution,4
-156,16,254,a,defensive_contribution,4
 156,16,266,a,defensive_contribution,3
 156,16,271,a,defensive_contribution,3
 156,16,569,a,defensive_contribution,3
 156,16,261,a,defensive_contribution,2
 156,16,636,a,defensive_contribution,2
 156,16,258,a,defensive_contribution,1
-156,16,626,a,defensive_contribution,1
 157,16,367,h,goals_scored,2
 157,16,515,a,goals_scored,1
 157,16,366,h,assists,1
@@ -10807,7 +10807,7 @@ fixture_id,gw,player_id,team_side,identifier,value
 157,16,512,a,yellow_cards,1
 157,16,514,a,yellow_cards,1
 157,16,525,a,yellow_cards,1
-157,16,350,h,saves,5
+157,16,350,h,saves,6
 157,16,496,a,saves,5
 157,16,367,h,bonus,3
 157,16,366,h,bonus,1
@@ -10816,8 +10816,8 @@ fixture_id,gw,player_id,team_side,identifier,value
 157,16,366,h,bps,27
 157,16,627,h,bps,22
 157,16,372,h,bps,21
+157,16,350,h,bps,17
 157,16,375,h,bps,15
-157,16,350,h,bps,14
 157,16,368,h,bps,14
 157,16,362,h,bps,9
 157,16,379,h,bps,9
@@ -10833,7 +10833,7 @@ fixture_id,gw,player_id,team_side,identifier,value
 157,16,455,a,bps,22
 157,16,512,a,bps,21
 157,16,525,a,bps,17
-157,16,112,a,bps,13
+157,16,112,a,bps,15
 157,16,502,a,bps,11
 157,16,514,a,bps,10
 157,16,503,a,bps,9
@@ -10842,6 +10842,7 @@ fixture_id,gw,player_id,team_side,identifier,value
 157,16,401,a,bps,4
 157,16,521,a,bps,4
 157,16,520,a,bps,3
+157,16,506,a,bps,2
 157,16,375,h,defensive_contribution,15
 157,16,362,h,defensive_contribution,13
 157,16,372,h,defensive_contribution,13
@@ -10852,7 +10853,6 @@ fixture_id,gw,player_id,team_side,identifier,value
 157,16,367,h,defensive_contribution,6
 157,16,368,h,defensive_contribution,4
 157,16,357,h,defensive_contribution,2
-157,16,359,h,defensive_contribution,1
 157,16,379,h,defensive_contribution,1
 157,16,525,a,defensive_contribution,14
 157,16,112,a,defensive_contribution,11
