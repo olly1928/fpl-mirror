@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-19T22:40:59.074367+00:00",
+  "fetched_at": "2026-12-20T01:35:38.477173+00:00",
   "team_id": 790889,
   "entry_name": "Meeks Freeks",
   "manager": "Oliver Meiklejohn",
@@ -8,12 +8,12 @@
   "next_deadline": "2026-12-26T11:00:00Z",
   "preseason": false,
   "overall_points": 915,
-  "overall_rank": 1832021,
+  "overall_rank": 1832308,
   "bank": 0.7,
   "squad_value": 101.0,
-  "squad_selling_value": 991,
-  "squad_market_value": 1003,
-  "available_budget": 998,
+  "squad_selling_value": 992,
+  "squad_market_value": 1005,
+  "available_budget": 999,
   "notes": [
     "FREE TRANSFERS: ESTIMATE ONLY — the FPL API does not expose free transfers. Derived from transfer history assuming 1 earned per gameweek, banked to a maximum of 5, with wildcard/free-hit weeks not consuming any. Confirm on the FPL site before making transfer decisions.",
     "SELLING PRICES: DERIVED, not fetched — and they are the numbers to do transfer maths with, not 'now_cost'. Purchase price comes from one of two sources, recorded per player in selling_prices[id].source: 'transfer' means element_in_cost on the most recent non-Free-Hit transfer that brought the player in, which is literally what was paid; 'initial_squad' means the player has been held since GW1 and the purchase price is bootstrap-static's now_cost minus cost_change_start, which is the GW1 price because pre-season prices are static. Selling price is then the full fall, or the purchase price plus half of any rise rounded down. 12 from a transfer record, 3 derived from the initial squad — the latter assume the player was never sold and re-bought. Free Hit transfers are excluded; wildcard transfers count.",
@@ -902,8 +902,8 @@
           "entry": 2328199,
           "entry_name": "Super Saiyan Sarr",
           "manager": "Michael Bird",
-          "event_total": 32,
-          "total": 909,
+          "event_total": 34,
+          "total": 911,
           "is_me": false
         },
         {
@@ -1193,7 +1193,7 @@
       "full_name": "Maxim De Cuyper",
       "team": "BHA",
       "pos": "DEF",
-      "now_cost": 5.7,
+      "now_cost": 5.8,
       "multiplier": 1,
       "is_captain": false,
       "is_vice_captain": false,
@@ -1295,7 +1295,7 @@
       "full_name": "Erling Haaland",
       "team": "MCI",
       "pos": "FWD",
-      "now_cost": 15.8,
+      "now_cost": 15.9,
       "multiplier": 2,
       "is_captain": true,
       "is_vice_captain": false,
@@ -1418,7 +1418,7 @@
       "suspect": false
     },
     "115": {
-      "now_cost": 57,
+      "now_cost": 58,
       "purchase": 57,
       "selling": 57,
       "source": "transfer",
@@ -1466,9 +1466,9 @@
       "suspect": false
     },
     "411": {
-      "now_cost": 158,
+      "now_cost": 159,
       "purchase": 155,
-      "selling": 156,
+      "selling": 157,
       "source": "initial_squad",
       "bought_event": null,
       "suspect": false
