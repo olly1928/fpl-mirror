@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-20T18:10:59.960100+00:00",
+  "fetched_at": "2026-12-20T22:02:30.793015+00:00",
   "team_id": 790889,
   "entry_name": "Meeks Freeks",
   "manager": "Oliver Meiklejohn",
@@ -7,8 +7,8 @@
   "next_event": 17,
   "next_deadline": "2026-12-26T11:00:00Z",
   "preseason": false,
-  "overall_points": 956,
-  "overall_rank": 1473462,
+  "overall_points": 955,
+  "overall_rank": 1497690,
   "bank": 0.7,
   "squad_value": 101.0,
   "squad_selling_value": 992,
@@ -171,9 +171,9 @@
     },
     {
       "event": 16,
-      "points": 74,
-      "overall_rank": 1832012,
-      "rank": 206662,
+      "points": 115,
+      "overall_rank": 1475729,
+      "rank": 31823,
       "transfers": 1,
       "transfer_cost": 0,
       "points_on_bench": 0
@@ -632,8 +632,8 @@
           "entry": 62697,
           "entry_name": "Cherki Dinosaurs",
           "manager": "Jamie Howson",
-          "event_total": 81,
-          "total": 1043,
+          "event_total": 80,
+          "total": 1042,
           "is_me": false
         },
         {
@@ -642,8 +642,8 @@
           "entry": 790889,
           "entry_name": "Meeks Freeks",
           "manager": "Oliver Meiklejohn",
-          "event_total": 115,
-          "total": 956,
+          "event_total": 114,
+          "total": 955,
           "is_me": true
         }
       ]
@@ -672,8 +672,8 @@
           "entry": 3886598,
           "entry_name": "Col's Trolls",
           "manager": "James Collins",
-          "event_total": 86,
-          "total": 983,
+          "event_total": 85,
+          "total": 982,
           "is_me": false
         },
         {
@@ -682,8 +682,8 @@
           "entry": 790889,
           "entry_name": "Meeks Freeks",
           "manager": "Oliver Meiklejohn",
-          "event_total": 115,
-          "total": 956,
+          "event_total": 114,
+          "total": 955,
           "is_me": true
         },
         {
@@ -732,8 +732,8 @@
           "entry": 790889,
           "entry_name": "Meeks Freeks",
           "manager": "Oliver Meiklejohn",
-          "event_total": 115,
-          "total": 956,
+          "event_total": 114,
+          "total": 955,
           "is_me": true
         },
         {
@@ -782,8 +782,8 @@
           "entry": 351753,
           "entry_name": "XabiDooWhereAreYou",
           "manager": "Andrii Makarenko",
-          "event_total": 85,
-          "total": 1024,
+          "event_total": 84,
+          "total": 1023,
           "is_me": false
         },
         {
@@ -792,8 +792,8 @@
           "entry": 2753182,
           "entry_name": "Daizen & Confused",
           "manager": "Jamie McGachy",
-          "event_total": 95,
-          "total": 1023,
+          "event_total": 94,
+          "total": 1022,
           "is_me": false
         },
         {
@@ -882,8 +882,8 @@
           "entry": 790889,
           "entry_name": "Meeks Freeks",
           "manager": "Oliver Meiklejohn",
-          "event_total": 115,
-          "total": 956,
+          "event_total": 114,
+          "total": 955,
           "is_me": true
         },
         {
@@ -912,8 +912,8 @@
           "entry": 4780428,
           "entry_name": "Viva Les Vegas",
           "manager": "James Davies",
-          "event_total": 77,
-          "total": 924,
+          "event_total": 76,
+          "total": 923,
           "is_me": false
         },
         {
@@ -982,8 +982,8 @@
           "entry": 8853128,
           "entry_name": "Jesse's Team",
           "manager": "Jesse Huling",
-          "event_total": 31,
-          "total": 658,
+          "event_total": 30,
+          "total": 657,
           "is_me": false
         }
       ]
@@ -1012,8 +1012,8 @@
           "entry": 790889,
           "entry_name": "Meeks Freeks",
           "manager": "Oliver Meiklejohn",
-          "event_total": 115,
-          "total": 956,
+          "event_total": 114,
+          "total": 955,
           "is_me": true
         },
         {
@@ -1092,8 +1092,8 @@
           "entry": 790889,
           "entry_name": "Meeks Freeks",
           "manager": "Oliver Meiklejohn",
-          "event_total": 115,
-          "total": 956,
+          "event_total": 114,
+          "total": 955,
           "is_me": true
         },
         {
