@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-20T22:02:30.793015+00:00",
+  "fetched_at": "2026-12-21T01:45:07.410002+00:00",
   "team_id": 790889,
   "entry_name": "Meeks Freeks",
   "manager": "Oliver Meiklejohn",
@@ -8,11 +8,11 @@
   "next_deadline": "2026-12-26T11:00:00Z",
   "preseason": false,
   "overall_points": 955,
-  "overall_rank": 1497690,
+  "overall_rank": 1497686,
   "bank": 0.7,
   "squad_value": 101.0,
   "squad_selling_value": 992,
-  "squad_market_value": 1005,
+  "squad_market_value": 1006,
   "available_budget": 999,
   "notes": [
     "FREE TRANSFERS: ESTIMATE ONLY — the FPL API does not expose free transfers. Derived from transfer history assuming 1 earned per gameweek, banked to a maximum of 5, with wildcard/free-hit weeks not consuming any. Confirm on the FPL site before making transfer decisions.",
@@ -1312,7 +1312,7 @@
       "full_name": "Dominic Calvert-Lewin",
       "team": "LEE",
       "pos": "FWD",
-      "now_cost": 6.4,
+      "now_cost": 6.5,
       "multiplier": 1,
       "is_captain": false,
       "is_vice_captain": false,
@@ -1474,7 +1474,7 @@
       "suspect": false
     },
     "346": {
-      "now_cost": 64,
+      "now_cost": 65,
       "purchase": 60,
       "selling": 62,
       "source": "initial_squad",

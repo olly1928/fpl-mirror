@@ -1,4 +1,4 @@
-# season=2026/27 preseason=False next_gw=17 deadline=2026-12-26T11:00:00Z players=686 fetched=2026-12-20T22:02:33+00:00
+# season=2026/27 preseason=False next_gw=17 deadline=2026-12-26T11:00:00Z players=686 fetched=2026-12-21T01:45:08+00:00
 # One row per fixture per player per stat, flattened from fixtures[].stats.
 # team_side: h=home side, a=away side. Empty until fixtures are played.
 # Unlike the other append-only files this one is rebuilt each run, so FPL's later bonus-point and stat corrections are picked up.
@@ -10814,11 +10814,11 @@ fixture_id,gw,player_id,team_side,identifier,value
 154,16,109,h,bps,41
 154,16,114,h,bps,39
 154,16,124,h,bps,37
-154,16,113,h,bps,30
+154,16,113,h,bps,31
 154,16,504,h,bps,30
 154,16,639,h,bps,25
 154,16,122,h,bps,23
-154,16,328,h,bps,21
+154,16,328,h,bps,23
 154,16,138,h,bps,12
 154,16,123,h,bps,6
 154,16,119,h,bps,5
@@ -10828,8 +10828,8 @@ fixture_id,gw,player_id,team_side,identifier,value
 154,16,310,a,bps,14
 154,16,571,a,bps,13
 154,16,591,a,bps,11
+154,16,315,a,bps,9
 154,16,300,a,bps,8
-154,16,315,a,bps,8
 154,16,562,a,bps,7
 154,16,320,a,bps,6
 154,16,305,a,bps,5
@@ -10838,15 +10838,15 @@ fixture_id,gw,player_id,team_side,identifier,value
 154,16,309,a,bps,3
 154,16,324,a,bps,2
 154,16,259,a,bps,-1
-154,16,304,a,bps,-3
+154,16,304,a,bps,-4
 154,16,592,a,bps,-8
 154,16,306,a,bps,-9
 154,16,127,h,defensive_contribution,8
 154,16,328,h,defensive_contribution,8
 154,16,114,h,defensive_contribution,7
+154,16,639,h,defensive_contribution,7
 154,16,138,h,defensive_contribution,6
 154,16,504,h,defensive_contribution,6
-154,16,639,h,defensive_contribution,6
 154,16,115,h,defensive_contribution,3
 154,16,113,h,defensive_contribution,2
 154,16,123,h,defensive_contribution,2
@@ -10858,8 +10858,8 @@ fixture_id,gw,player_id,team_side,identifier,value
 154,16,571,a,defensive_contribution,14
 154,16,306,a,defensive_contribution,13
 154,16,259,a,defensive_contribution,12
-154,16,304,a,defensive_contribution,12
-154,16,310,a,defensive_contribution,8
+154,16,304,a,defensive_contribution,11
+154,16,310,a,defensive_contribution,9
 154,16,592,a,defensive_contribution,7
 154,16,562,a,defensive_contribution,5
 154,16,315,a,defensive_contribution,4
