@@ -1,4 +1,4 @@
-# season=2026/27 preseason=False next_gw=17 deadline=2026-12-26T11:00:00Z players=686 fetched=2026-12-21T01:45:08+00:00
+# season=2026/27 preseason=False next_gw=17 deadline=2026-12-26T11:00:00Z players=686 fetched=2026-12-21T07:14:14+00:00
 # One row per fixture per player per stat, flattened from fixtures[].stats.
 # team_side: h=home side, a=away side. Empty until fixtures are played.
 # Unlike the other append-only files this one is rebuilt each run, so FPL's later bonus-point and stat corrections are picked up.
@@ -10596,15 +10596,15 @@ fixture_id,gw,player_id,team_side,identifier,value
 151,16,10,h,bps,29
 151,16,557,h,bps,26
 151,16,9,h,bps,24
-151,16,452,h,bps,17
 151,16,13,h,bps,15
-151,16,15,h,bps,15
+151,16,452,h,bps,15
 151,16,1,h,bps,13
+151,16,15,h,bps,13
 151,16,4,h,bps,10
-151,16,31,h,bps,8
 151,16,16,h,bps,7
-151,16,5,h,bps,4
+151,16,31,h,bps,6
 151,16,17,h,bps,4
+151,16,5,h,bps,3
 151,16,14,h,bps,3
 151,16,19,h,bps,3
 151,16,426,a,bps,52
@@ -10612,19 +10612,20 @@ fixture_id,gw,player_id,team_side,identifier,value
 151,16,432,a,bps,14
 151,16,429,a,bps,13
 151,16,418,a,bps,12
-151,16,415,a,bps,8
+151,16,162,a,bps,9
+151,16,415,a,bps,9
 151,16,430,a,bps,7
 151,16,428,a,bps,5
 151,16,43,a,bps,4
 151,16,412,a,bps,4
 151,16,435,a,bps,4
-151,16,162,a,bps,3
 151,16,440,a,bps,2
+151,16,417,a,bps,-1
 151,16,422,a,bps,-1
 151,16,13,h,defensive_contribution,12
 151,16,4,h,defensive_contribution,9
+151,16,452,h,defensive_contribution,8
 151,16,9,h,defensive_contribution,7
-151,16,452,h,defensive_contribution,7
 151,16,10,h,defensive_contribution,4
 151,16,26,h,defensive_contribution,4
 151,16,31,h,defensive_contribution,4
@@ -10638,9 +10639,9 @@ fixture_id,gw,player_id,team_side,identifier,value
 151,16,423,a,defensive_contribution,8
 151,16,430,a,defensive_contribution,6
 151,16,422,a,defensive_contribution,5
+151,16,432,a,defensive_contribution,5
 151,16,43,a,defensive_contribution,4
 151,16,426,a,defensive_contribution,4
-151,16,432,a,defensive_contribution,4
 151,16,415,a,defensive_contribution,3
 151,16,428,a,defensive_contribution,3
 151,16,418,a,defensive_contribution,2
