@@ -1,16 +1,16 @@
 {
   "build_snapshots": {
-    "last_run_at": "2026-12-23T21:45:14+00:00",
+    "last_run_at": "2026-12-24T02:07:40+00:00",
     "expected_interval_minutes": 60,
     "warnings": [],
-    "last_snapshot_at": "2026-12-23T21:45:14+00:00",
-    "last_baseline_date": "2026-12-23",
-    "last_rows_written": 626,
+    "last_snapshot_at": "2026-12-24T02:07:39+00:00",
+    "last_baseline_date": "2026-12-24",
+    "last_rows_written": 686,
     "current_file": "data/snapshots/2026-12.csv",
     "mode": "delta"
   },
   "build_player_history": {
-    "last_run_at": "2026-12-23T21:45:14+00:00",
+    "last_run_at": "2026-12-24T02:07:40+00:00",
     "expected_interval_minutes": 60,
     "warnings": [],
     "captured_gameweeks": [
@@ -34,7 +34,7 @@
     "last_rows_written": 0
   },
   "build_squad": {
-    "last_run_at": "2026-12-23T21:45:16+00:00",
+    "last_run_at": "2026-12-24T02:07:42+00:00",
     "expected_interval_minutes": 60,
     "warnings": [],
     "picks": 15,
@@ -44,7 +44,7 @@
     "selling_prices_confidence": "derived"
   },
   "build_fpl": {
-    "last_run_at": "2026-12-23T21:45:16+00:00",
+    "last_run_at": "2026-12-24T02:07:42+00:00",
     "expected_interval_minutes": 60,
     "warnings": [],
     "files": [
