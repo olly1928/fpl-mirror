@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-12-26T08:48:33+00:00",
+  "fetched_at": "2026-12-26T15:26:51+00:00",
   "season": "2026/27",
   "preseason": false,
-  "current_event": 16,
-  "next_event": 17,
-  "next_deadline": "2026-12-26T11:00:00Z",
+  "current_event": 17,
+  "next_event": 18,
+  "next_deadline": "2026-12-29T18:00:00Z",
   "player_count": 686,
   "teams_in_game": [
     "ARS",
@@ -476,7 +476,7 @@
       "deadline_time": "2026-12-19T11:00:00Z",
       "finished": true,
       "data_checked": true,
-      "is_current": true,
+      "is_current": false,
       "is_next": false,
       "average_entry_score": 68,
       "highest_score": 155,
@@ -506,28 +506,28 @@
       "deadline_time": "2026-12-26T11:00:00Z",
       "finished": false,
       "data_checked": false,
-      "is_current": false,
-      "is_next": true,
+      "is_current": true,
+      "is_next": false,
       "average_entry_score": 0,
       "highest_score": null,
-      "most_captained": null,
-      "most_selected": null,
+      "most_captained": 411,
+      "most_selected": 411,
       "chip_plays": [
         {
           "chip_name": "bboost",
-          "num_played": 89388
+          "num_played": 412125
         },
         {
           "chip_name": "freehit",
-          "num_played": 55470
+          "num_played": 308430
         },
         {
           "chip_name": "wildcard",
-          "num_played": 41119
+          "num_played": 202579
         },
         {
           "chip_name": "3xc",
-          "num_played": 46584
+          "num_played": 225092
         }
       ]
     },
@@ -537,7 +537,7 @@
       "finished": false,
       "data_checked": false,
       "is_current": false,
-      "is_next": false,
+      "is_next": true,
       "average_entry_score": 0,
       "highest_score": null,
       "most_captained": null,
@@ -1048,7 +1048,7 @@
   "warnings": [],
   "components": {
     "build_fpl": {
-      "last_run_at": "2026-12-26T08:48:33+00:00",
+      "last_run_at": "2026-12-26T15:26:51+00:00",
       "expected_interval_minutes": 60,
       "stale_after_minutes": 120,
       "stale": false
@@ -1060,19 +1060,19 @@
       "stale": false
     },
     "build_player_history": {
-      "last_run_at": "2026-12-26T08:48:32+00:00",
+      "last_run_at": "2026-12-26T15:26:49+00:00",
       "expected_interval_minutes": 60,
       "stale_after_minutes": 120,
       "stale": false
     },
     "build_snapshots": {
-      "last_run_at": "2026-12-26T08:48:31+00:00",
+      "last_run_at": "2026-12-26T15:26:49+00:00",
       "expected_interval_minutes": 60,
       "stale_after_minutes": 120,
       "stale": false
     },
     "build_squad": {
-      "last_run_at": "2026-12-26T08:48:33+00:00",
+      "last_run_at": "2026-12-26T15:26:51+00:00",
       "expected_interval_minutes": 60,
       "stale_after_minutes": 120,
       "stale": false
