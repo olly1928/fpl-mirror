@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-27T17:13:44.617140+00:00",
+  "fetched_at": "2026-12-27T21:45:08.285500+00:00",
   "team_id": 790889,
   "entry_name": "Meeks Freeks",
   "manager": "Oliver Meiklejohn",
@@ -7,8 +7,8 @@
   "next_event": 18,
   "next_deadline": "2026-12-29T18:00:00Z",
   "preseason": false,
-  "overall_points": 1009,
-  "overall_rank": 1823886,
+  "overall_points": 1012,
+  "overall_rank": 1867341,
   "bank": 0.0,
   "squad_value": 101.4,
   "squad_selling_value": 1000,
@@ -659,8 +659,8 @@
           "entry": 62697,
           "entry_name": "Cherki Dinosaurs",
           "manager": "Jamie Howson",
-          "event_total": 53,
-          "total": 1095,
+          "event_total": 56,
+          "total": 1098,
           "is_me": false
         },
         {
@@ -669,8 +669,8 @@
           "entry": 790889,
           "entry_name": "Meeks Freeks",
           "manager": "Oliver Meiklejohn",
-          "event_total": 54,
-          "total": 1009,
+          "event_total": 57,
+          "total": 1012,
           "is_me": true
         }
       ]
@@ -685,22 +685,22 @@
       "standings": [
         {
           "rank": 1,
-          "last_rank": 2,
-          "entry": 3886598,
-          "entry_name": "Col's Trolls",
-          "manager": "James Collins",
-          "event_total": 58,
-          "total": 1042,
-          "is_me": false
-        },
-        {
-          "rank": 2,
           "last_rank": 1,
           "entry": 1868009,
           "entry_name": "No More Mr Rice Kai",
           "manager": "Anai Patel",
-          "event_total": 51,
-          "total": 1038,
+          "event_total": 61,
+          "total": 1048,
+          "is_me": false
+        },
+        {
+          "rank": 2,
+          "last_rank": 2,
+          "entry": 3886598,
+          "entry_name": "Col's Trolls",
+          "manager": "James Collins",
+          "event_total": 59,
+          "total": 1043,
           "is_me": false
         },
         {
@@ -709,8 +709,8 @@
           "entry": 790889,
           "entry_name": "Meeks Freeks",
           "manager": "Oliver Meiklejohn",
-          "event_total": 54,
-          "total": 1009,
+          "event_total": 57,
+          "total": 1012,
           "is_me": true
         },
         {
@@ -729,8 +729,8 @@
           "entry": 4199979,
           "entry_name": "Cold Bridge",
           "manager": "Joy Jesuthasan",
-          "event_total": 47,
-          "total": 975,
+          "event_total": 55,
+          "total": 983,
           "is_me": false
         },
         {
@@ -739,8 +739,8 @@
           "entry": 7267539,
           "entry_name": "Chilli Con Cairney",
           "manager": "Paddy Hagger",
-          "event_total": 47,
-          "total": 953,
+          "event_total": 55,
+          "total": 961,
           "is_me": false
         }
       ]
@@ -759,8 +759,8 @@
           "entry": 790889,
           "entry_name": "Meeks Freeks",
           "manager": "Oliver Meiklejohn",
-          "event_total": 54,
-          "total": 1009,
+          "event_total": 57,
+          "total": 1012,
           "is_me": true
         },
         {
@@ -769,8 +769,8 @@
           "entry": 5749977,
           "entry_name": "SEAN",
           "manager": "Sean McGonigle",
-          "event_total": 66,
-          "total": 965,
+          "event_total": 72,
+          "total": 971,
           "is_me": false
         },
         {
@@ -779,8 +779,8 @@
           "entry": 3822576,
           "entry_name": "Yoan Wissa Harry",
           "manager": "Matty Fairgrieve",
-          "event_total": 49,
-          "total": 916,
+          "event_total": 57,
+          "total": 924,
           "is_me": false
         },
         {
@@ -789,8 +789,8 @@
           "entry": 6758481,
           "entry_name": "chilli con Cairney",
           "manager": "Joe Raven",
-          "event_total": 33,
-          "total": 796,
+          "event_total": 40,
+          "total": 803,
           "is_me": false
         }
       ]
@@ -809,8 +809,8 @@
           "entry": 2753182,
           "entry_name": "Daizen & Confused",
           "manager": "Jamie McGachy",
-          "event_total": 66,
-          "total": 1090,
+          "event_total": 67,
+          "total": 1091,
           "is_me": false
         },
         {
@@ -829,8 +829,8 @@
           "entry": 351753,
           "entry_name": "XabiDooWhereAreYou",
           "manager": "Andrii Makarenko",
-          "event_total": 53,
-          "total": 1078,
+          "event_total": 58,
+          "total": 1083,
           "is_me": false
         },
         {
@@ -839,8 +839,8 @@
           "entry": 662743,
           "entry_name": "Haaland Globetroterz",
           "manager": "Kelly Millsaps",
-          "event_total": 64,
-          "total": 1056,
+          "event_total": 68,
+          "total": 1060,
           "is_me": false
         },
         {
@@ -849,8 +849,8 @@
           "entry": 5122358,
           "entry_name": "Rohan Van Pedro",
           "manager": "Rohan Holder",
-          "event_total": 44,
-          "total": 1052,
+          "event_total": 51,
+          "total": 1059,
           "is_me": false
         },
         {
@@ -859,8 +859,8 @@
           "entry": 5984664,
           "entry_name": "Wishing4Wigan",
           "manager": "Micajah Dudley",
-          "event_total": 68,
-          "total": 1045,
+          "event_total": 70,
+          "total": 1047,
           "is_me": false
         },
         {
@@ -869,8 +869,8 @@
           "entry": 2940306,
           "entry_name": "SomeRandomName",
           "manager": "Ania ER",
-          "event_total": 51,
-          "total": 1040,
+          "event_total": 57,
+          "total": 1046,
           "is_me": false
         },
         {
@@ -885,32 +885,32 @@
         },
         {
           "rank": 9,
-          "last_rank": 8,
-          "entry": 3820692,
-          "entry_name": "somgorsi",
-          "manager": "Hubert Kaźmierczak",
-          "event_total": 57,
-          "total": 1025,
-          "is_me": false
-        },
-        {
-          "rank": 10,
-          "last_rank": 9,
-          "entry": 687538,
-          "entry_name": "week_foot_11",
-          "manager": "Samip Thakkar",
-          "event_total": 58,
-          "total": 1022,
-          "is_me": false
-        },
-        {
-          "rank": 11,
           "last_rank": 11,
           "entry": 3747240,
           "entry_name": "VAR-a-Lago",
           "manager": "Mike Phillips",
+          "event_total": 72,
+          "total": 1030,
+          "is_me": false
+        },
+        {
+          "rank": 10,
+          "last_rank": 8,
+          "entry": 3820692,
+          "entry_name": "somgorsi",
+          "manager": "Hubert Kaźmierczak",
+          "event_total": 59,
+          "total": 1027,
+          "is_me": false
+        },
+        {
+          "rank": 11,
+          "last_rank": 9,
+          "entry": 687538,
+          "entry_name": "week_foot_11",
+          "manager": "Samip Thakkar",
           "event_total": 62,
-          "total": 1020,
+          "total": 1026,
           "is_me": false
         },
         {
@@ -919,8 +919,8 @@
           "entry": 2328199,
           "entry_name": "Super Saiyan Sarr",
           "manager": "Michael Bird",
-          "event_total": 68,
-          "total": 1012,
+          "event_total": 78,
+          "total": 1022,
           "is_me": false
         },
         {
@@ -929,8 +929,8 @@
           "entry": 790889,
           "entry_name": "Meeks Freeks",
           "manager": "Oliver Meiklejohn",
-          "event_total": 54,
-          "total": 1009,
+          "event_total": 57,
+          "total": 1012,
           "is_me": true
         },
         {
@@ -939,8 +939,8 @@
           "entry": 4780428,
           "entry_name": "Viva Les Vegas",
           "manager": "James Davies",
-          "event_total": 72,
-          "total": 997,
+          "event_total": 75,
+          "total": 1000,
           "is_me": false
         },
         {
@@ -959,8 +959,8 @@
           "entry": 2387148,
           "entry_name": "Amadness",
           "manager": "Michal Nowak",
-          "event_total": 70,
-          "total": 979,
+          "event_total": 74,
+          "total": 983,
           "is_me": false
         },
         {
@@ -979,8 +979,8 @@
           "entry": 1335880,
           "entry_name": "The Szo Show",
           "manager": "Chris Stern",
-          "event_total": 71,
-          "total": 952,
+          "event_total": 73,
+          "total": 954,
           "is_me": false
         },
         {
@@ -989,8 +989,8 @@
           "entry": 2527602,
           "entry_name": "Peak Roy Hodgson FC",
           "manager": "Andrew Hayes",
-          "event_total": 39,
-          "total": 888,
+          "event_total": 53,
+          "total": 902,
           "is_me": false
         },
         {
@@ -1009,8 +1009,8 @@
           "entry": 8853128,
           "entry_name": "Jesse's Team",
           "manager": "Jesse Huling",
-          "event_total": 42,
-          "total": 715,
+          "event_total": 43,
+          "total": 716,
           "is_me": false
         }
       ]
@@ -1018,7 +1018,7 @@
     {
       "id": 765116,
       "name": "The League 26-27",
-      "my_rank": 3,
+      "my_rank": 4,
       "my_last_rank": 3,
       "entries": 7,
       "standings_truncated_to": null,
@@ -1029,8 +1029,8 @@
           "entry": 2316299,
           "entry_name": "Caput mensae",
           "manager": "Huw Meredith",
-          "event_total": 50,
-          "total": 1066,
+          "event_total": 64,
+          "total": 1080,
           "is_me": false
         },
         {
@@ -1039,29 +1039,29 @@
           "entry": 5887119,
           "entry_name": "You Araujo",
           "manager": "Finn Meredith",
-          "event_total": 68,
-          "total": 1026,
+          "event_total": 73,
+          "total": 1031,
           "is_me": false
         },
         {
           "rank": 3,
-          "last_rank": 3,
-          "entry": 790889,
-          "entry_name": "Meeks Freeks",
-          "manager": "Oliver Meiklejohn",
-          "event_total": 54,
-          "total": 1009,
-          "is_me": true
-        },
-        {
-          "rank": 4,
           "last_rank": 4,
           "entry": 1732178,
           "entry_name": "(Haa)Land Rover",
           "manager": "Joe Meiklejohn",
-          "event_total": 72,
-          "total": 1005,
+          "event_total": 82,
+          "total": 1015,
           "is_me": false
+        },
+        {
+          "rank": 4,
+          "last_rank": 3,
+          "entry": 790889,
+          "entry_name": "Meeks Freeks",
+          "manager": "Oliver Meiklejohn",
+          "event_total": 57,
+          "total": 1012,
+          "is_me": true
         },
         {
           "rank": 5,
@@ -1069,8 +1069,8 @@
           "entry": 8668432,
           "entry_name": "MMDGAF FC",
           "manager": "Helen Maude",
-          "event_total": 72,
-          "total": 963,
+          "event_total": 74,
+          "total": 965,
           "is_me": false
         },
         {
@@ -1089,8 +1089,8 @@
           "entry": 7113295,
           "entry_name": "Eze does, Eze goes",
           "manager": "Gus Price",
-          "event_total": 19,
-          "total": 725,
+          "event_total": 27,
+          "total": 733,
           "is_me": false
         }
       ]
@@ -1098,7 +1098,7 @@
     {
       "id": 1409321,
       "name": "Just for fun 26-27",
-      "my_rank": 2,
+      "my_rank": 3,
       "my_last_rank": 2,
       "entries": 5,
       "standings_truncated_to": null,
@@ -1109,29 +1109,29 @@
           "entry": 6418014,
           "entry_name": "Murrays Marauders FC",
           "manager": "Ross Murray",
-          "event_total": 70,
-          "total": 1099,
+          "event_total": 78,
+          "total": 1107,
           "is_me": false
         },
         {
           "rank": 2,
-          "last_rank": 2,
-          "entry": 790889,
-          "entry_name": "Meeks Freeks",
-          "manager": "Oliver Meiklejohn",
-          "event_total": 54,
-          "total": 1009,
-          "is_me": true
-        },
-        {
-          "rank": 3,
           "last_rank": 3,
           "entry": 1732178,
           "entry_name": "(Haa)Land Rover",
           "manager": "Joe Meiklejohn",
-          "event_total": 72,
-          "total": 1005,
+          "event_total": 82,
+          "total": 1015,
           "is_me": false
+        },
+        {
+          "rank": 3,
+          "last_rank": 2,
+          "entry": 790889,
+          "entry_name": "Meeks Freeks",
+          "manager": "Oliver Meiklejohn",
+          "event_total": 57,
+          "total": 1012,
+          "is_me": true
         },
         {
           "rank": 4,
@@ -1139,8 +1139,8 @@
           "entry": 636134,
           "entry_name": "Hobblers 2",
           "manager": "Andrew Hasler",
-          "event_total": 77,
-          "total": 828,
+          "event_total": 81,
+          "total": 832,
           "is_me": false
         },
         {
