@@ -1,26 +1,26 @@
-# season=2026/27 preseason=False next_gw=18 deadline=2026-12-29T18:00:00Z players=691 fetched=2026-12-28T08:03:15+00:00
+# season=2026/27 preseason=False next_gw=18 deadline=2026-12-29T18:00:00Z players=691 fetched=2026-12-28T09:08:10+00:00
 # FPL's own team strength ratings, then a league table this mirror computes.
 # EXPECTED, NOT A FAULT: 10 of FPL's columns are always empty or zero and always have been — draw, loss, played, points, strength, strength_attack_away, strength_attack_home, strength_defence_away, strength_defence_home, win. This is upstream, it is not changing, and it does not need reporting. See known_empty in meta.json.
 # USE INSTEAD: strength_overall_home/strength_overall_away for the ratings, and the derived_* columns for the table. Both are populated.
-# derived_* are computed here from the 160 finished fixture(s) in fixtures.csv, NOT mirrored. derived_form is the last five results, most recent first. FPL's 'position' is live and does update; its other table columns do not.
+# derived_* are computed here from the 170 finished fixture(s) in fixtures.csv, NOT mirrored. derived_form is the last five results, most recent first. FPL's 'position' is live and does update; its other table columns do not.
 id,code,name,short_name,strength,strength_overall_home,strength_overall_away,strength_attack_home,strength_attack_away,strength_defence_home,strength_defence_away,played,win,draw,loss,points,position,form,derived_played,derived_win,derived_draw,derived_loss,derived_gf,derived_ga,derived_gd,derived_points,derived_position,derived_form
-1,3,Arsenal,ARS,,4,5,0,0,0,0,0,0,0,0,0,1,,16,11,4,1,28,14,14,37,1,WWDDD
-2,7,Aston Villa,AVL,,3,3,0,0,0,0,0,0,0,0,0,7,,16,6,7,3,29,23,6,25,7,WWDWD
-5,36,Brighton,BHA,,4,4,0,0,0,0,0,0,0,0,0,3,,16,9,3,4,32,11,21,30,3,WWDDL
-3,91,Bournemouth,BOU,,3,3,0,0,0,0,0,0,0,0,0,11,,16,6,5,5,22,22,0,23,11,DLLDW
-4,94,Brentford,BRE,,3,4,0,0,0,0,0,0,0,0,0,6,,16,6,7,3,29,17,12,25,6,LWDDW
-6,8,Chelsea,CHE,,3,4,0,0,0,0,0,0,0,0,0,10,,16,7,2,7,30,29,1,23,10,LDWWL
-7,9,Coventry City,COV,,2,2,0,0,0,0,0,0,0,0,0,15,,16,5,1,10,17,34,-17,16,15,DLLWL
-8,31,Crystal Palace,CRY,,2,2,0,0,0,0,0,0,0,0,0,18,,16,3,3,10,22,38,-16,12,18,DWDLL
-9,11,Everton,EVE,,3,3,0,0,0,0,0,0,0,0,0,14,,16,4,6,6,18,23,-5,18,14,LLDLD
-10,54,Fulham,FUL,,2,2,0,0,0,0,0,0,0,0,0,17,,16,2,7,7,15,23,-8,13,17,LLDDL
-11,88,Hull City,HUL,,3,3,0,0,0,0,0,0,0,0,0,9,,16,6,6,4,22,16,6,24,9,LWWDW
-12,40,Ipswich Town,IPS,,2,2,0,0,0,0,0,0,0,0,0,19,,16,3,3,10,18,35,-17,12,19,LLLLD
-13,2,Leeds,LEE,,3,4,0,0,0,0,0,0,0,0,0,5,,16,7,6,3,22,12,10,27,5,WDWLW
-14,14,Liverpool,LIV,,4,4,0,0,0,0,0,0,0,0,0,4,,16,8,5,3,23,16,7,29,4,WDLWD
-15,43,Man City,MCI,,4,5,0,0,0,0,0,0,0,0,0,2,,16,9,4,3,32,21,11,31,2,WDDWD
-16,1,Man Utd,MUN,,2,3,0,0,0,0,0,0,0,0,0,20,,16,2,5,9,21,35,-14,11,20,LLWLL
-17,4,Newcastle,NEW,,3,3,0,0,0,0,0,0,0,0,0,8,,16,7,4,5,25,21,4,25,8,WWLWW
-18,17,Nott'm Forest,NFO,,2,3,0,0,0,0,0,0,0,0,0,13,,16,4,6,6,17,21,-4,18,13,WDDDW
-20,56,Sunderland,SUN,,2,3,0,0,0,0,0,0,0,0,0,16,,16,3,5,8,14,25,-11,14,16,DDWLL
-19,6,Spurs,TOT,,3,3,0,0,0,0,0,0,0,0,0,12,,16,5,5,6,17,17,0,20,12,LLDDW
+1,3,Arsenal,ARS,,4,5,0,0,0,0,0,0,0,0,0,1,,17,11,5,1,29,15,14,38,1,DWWDD
+2,7,Aston Villa,AVL,,3,3,0,0,0,0,0,0,0,0,0,5,,17,7,7,3,31,23,8,28,5,WWWDW
+5,36,Brighton,BHA,,4,4,0,0,0,0,0,0,0,0,0,3,,17,10,3,4,36,11,25,33,3,WWWDD
+3,91,Bournemouth,BOU,,3,3,0,0,0,0,0,0,0,0,0,12,,17,6,5,6,22,23,-1,23,12,LDLLD
+4,94,Brentford,BRE,,3,4,0,0,0,0,0,0,0,0,0,7,,17,6,8,3,29,17,12,26,7,DLWDD
+6,8,Chelsea,CHE,,3,4,0,0,0,0,0,0,0,0,0,8,,17,8,2,7,33,30,3,26,8,WLDWW
+7,9,Coventry City,COV,,2,2,0,0,0,0,0,0,0,0,0,16,,17,5,1,11,18,37,-19,16,16,LDLLW
+8,31,Crystal Palace,CRY,,2,2,0,0,0,0,0,0,0,0,0,19,,17,3,4,10,23,39,-16,13,19,DDWDL
+9,11,Everton,EVE,,3,3,0,0,0,0,0,0,0,0,0,14,,17,4,6,7,18,25,-7,18,14,LLLDL
+10,54,Fulham,FUL,,2,2,0,0,0,0,0,0,0,0,0,18,,17,2,7,8,15,27,-12,13,18,LLLDD
+11,88,Hull City,HUL,,3,3,0,0,0,0,0,0,0,0,0,9,,17,6,7,4,23,17,6,25,9,DLWWD
+12,40,Ipswich Town,IPS,,2,2,0,0,0,0,0,0,0,0,0,20,,17,3,4,10,18,35,-17,13,20,DLLLL
+13,2,Leeds,LEE,,3,4,0,0,0,0,0,0,0,0,0,6,,17,7,6,4,22,14,8,27,6,LWDWL
+14,14,Liverpool,LIV,,4,4,0,0,0,0,0,0,0,0,0,4,,17,8,6,3,24,17,7,30,4,DWDLW
+15,43,Man City,MCI,,4,5,0,0,0,0,0,0,0,0,0,2,,17,10,4,3,34,22,12,34,2,WWDDW
+16,1,Man Utd,MUN,,2,3,0,0,0,0,0,0,0,0,0,17,,17,3,5,9,23,35,-12,14,17,WLLWL
+17,4,Newcastle,NEW,,3,3,0,0,0,0,0,0,0,0,0,10,,17,7,4,6,26,23,3,25,10,LWWLW
+18,17,Nott'm Forest,NFO,,2,3,0,0,0,0,0,0,0,0,0,13,,17,4,6,7,17,23,-6,18,13,LWDDD
+20,56,Sunderland,SUN,,2,3,0,0,0,0,0,0,0,0,0,15,,17,4,5,8,16,25,-9,17,15,WDDWL
+19,6,Spurs,TOT,,3,3,0,0,0,0,0,0,0,0,0,11,,17,6,5,6,18,17,1,23,11,WLLDD
