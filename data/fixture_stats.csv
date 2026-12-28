@@ -1,4 +1,4 @@
-# season=2026/27 preseason=False next_gw=18 deadline=2026-12-29T18:00:00Z players=691 fetched=2026-12-28T01:52:32+00:00
+# season=2026/27 preseason=False next_gw=18 deadline=2026-12-29T18:00:00Z players=691 fetched=2026-12-28T08:03:15+00:00
 # One row per fixture per player per stat, flattened from fixtures[].stats.
 # team_side: h=home side, a=away side. Empty until fixtures are played.
 # Unlike the other append-only files this one is rebuilt each run, so FPL's later bonus-point and stat corrections are picked up.
@@ -11446,7 +11446,7 @@ fixture_id,gw,player_id,team_side,identifier,value
 163,17,26,a,bonus,3
 163,17,15,a,bonus,1
 163,17,214,h,bps,31
-163,17,198,h,bps,22
+163,17,198,h,bps,23
 163,17,204,h,bps,18
 163,17,153,h,bps,16
 163,17,203,h,bps,14
@@ -11471,15 +11471,15 @@ fixture_id,gw,player_id,team_side,identifier,value
 163,17,9,a,bps,7
 163,17,8,a,bps,5
 163,17,1,a,bps,4
-163,17,16,a,bps,4
 163,17,14,a,bps,3
+163,17,16,a,bps,3
 163,17,20,a,bps,3
 163,17,25,a,bps,3
 163,17,5,a,bps,1
 163,17,211,h,defensive_contribution,15
 163,17,588,h,defensive_contribution,13
-163,17,214,h,defensive_contribution,11
-163,17,202,h,defensive_contribution,10
+163,17,202,h,defensive_contribution,11
+163,17,214,h,defensive_contribution,10
 163,17,153,h,defensive_contribution,8
 163,17,647,h,defensive_contribution,8
 163,17,203,h,defensive_contribution,7
@@ -11487,14 +11487,15 @@ fixture_id,gw,player_id,team_side,identifier,value
 163,17,204,h,defensive_contribution,6
 163,17,595,h,defensive_contribution,2
 163,17,213,h,defensive_contribution,1
+163,17,222,h,defensive_contribution,1
 163,17,224,h,defensive_contribution,1
 163,17,6,a,defensive_contribution,10
 163,17,17,a,defensive_contribution,9
 163,17,4,a,defensive_contribution,8
 163,17,557,a,defensive_contribution,7
 163,17,10,a,defensive_contribution,5
-163,17,16,a,defensive_contribution,5
 163,17,15,a,defensive_contribution,4
+163,17,16,a,defensive_contribution,4
 163,17,20,a,defensive_contribution,4
 163,17,13,a,defensive_contribution,3
 163,17,9,a,defensive_contribution,2
