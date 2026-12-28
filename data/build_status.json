@@ -1,18 +1,20 @@
 {
   "build_snapshots": {
-    "last_run_at": "2026-12-28T09:08:08+00:00",
+    "last_run_at": "2026-12-28T20:30:14+00:00",
     "expected_interval_minutes": 60,
     "warnings": [],
-    "last_snapshot_at": "2026-12-28T09:08:08+00:00",
+    "last_snapshot_at": "2026-12-28T20:30:14+00:00",
     "last_baseline_date": "2026-12-28",
-    "last_rows_written": 590,
+    "last_rows_written": 663,
     "current_file": "data/snapshots/2026-12.csv",
     "mode": "delta"
   },
   "build_player_history": {
-    "last_run_at": "2026-12-28T09:08:09+00:00",
+    "last_run_at": "2026-12-28T20:30:15+00:00",
     "expected_interval_minutes": 60,
-    "warnings": [],
+    "warnings": [
+      "event/17/live.stats: 4 new field(s) present in the API and not mirrored: can_auto_sub_in, can_auto_sub_out, in_dreamteam, played"
+    ],
     "captured_gameweeks": [
       1,
       2,
@@ -29,12 +31,13 @@
       13,
       14,
       15,
-      16
+      16,
+      17
     ],
-    "last_rows_written": 0
+    "last_rows_written": 691
   },
   "build_squad": {
-    "last_run_at": "2026-12-28T09:08:10+00:00",
+    "last_run_at": "2026-12-28T20:30:16+00:00",
     "expected_interval_minutes": 60,
     "warnings": [],
     "picks": 15,
@@ -44,9 +47,11 @@
     "selling_prices_confidence": "derived"
   },
   "build_fpl": {
-    "last_run_at": "2026-12-28T09:08:10+00:00",
+    "last_run_at": "2026-12-28T20:30:17+00:00",
     "expected_interval_minutes": 60,
-    "warnings": [],
+    "warnings": [
+      "odds.csv is 12h old (built 2026-12-28T08:20:32+00:00) with the GW deadline 21h away. Anything over 12h this close to a deadline predates the team news the market moves on — re-run the Odds mirror workflow before relying on it."
+    ],
     "files": [
       "players.csv",
       "teams.csv",
