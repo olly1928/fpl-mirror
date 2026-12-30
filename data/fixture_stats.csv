@@ -1,4 +1,4 @@
-# season=2026/27 preseason=False next_gw=19 deadline=2027-01-01T18:30:00Z players=692 fetched=2026-12-30T01:03:30+00:00
+# season=2026/27 preseason=False next_gw=19 deadline=2027-01-01T18:30:00Z players=692 fetched=2026-12-30T07:53:14+00:00
 # One row per fixture per player per stat, flattened from fixtures[].stats.
 # team_side: h=home side, a=away side. Empty until fixtures are played.
 # Unlike the other append-only files this one is rebuilt each run, so FPL's later bonus-point and stat corrections are picked up.
@@ -11999,10 +11999,10 @@ fixture_id,gw,player_id,team_side,identifier,value
 174,18,233,h,bps,23
 174,18,230,h,bps,22
 174,18,232,h,bps,21
+174,18,236,h,bps,18
 174,18,242,h,bps,18
 174,18,239,h,bps,17
-174,18,236,h,bps,16
-174,18,243,h,bps,11
+174,18,243,h,bps,12
 174,18,244,h,bps,11
 174,18,209,h,bps,5
 174,18,247,h,bps,3
@@ -12044,8 +12044,8 @@ fixture_id,gw,player_id,team_side,identifier,value
 174,18,411,a,defensive_contribution,5
 174,18,400,a,defensive_contribution,4
 174,18,237,a,defensive_contribution,3
+174,18,397,a,defensive_contribution,3
 174,18,389,a,defensive_contribution,2
-174,18,397,a,defensive_contribution,2
 176,18,335,a,goals_scored,2
 176,18,332,a,goals_scored,1
 176,18,346,a,goals_scored,1
@@ -12131,31 +12131,31 @@ fixture_id,gw,player_id,team_side,identifier,value
 180,18,496,h,saves,4
 180,18,109,a,saves,2
 180,18,401,h,bonus,2
+180,18,514,h,bonus,1
 180,18,138,a,bonus,3
-180,18,614,a,bonus,2
 180,18,401,h,bps,28
 180,18,514,h,bps,27
 180,18,496,h,bps,20
 180,18,503,h,bps,17
 180,18,525,h,bps,14
 180,18,112,h,bps,13
+180,18,522,h,bps,12
 180,18,502,h,bps,11
-180,18,522,h,bps,10
 180,18,520,h,bps,8
 180,18,499,h,bps,6
 180,18,516,h,bps,5
 180,18,498,h,bps,4
+180,18,519,h,bps,3
 180,18,526,h,bps,3
 180,18,601,h,bps,1
-180,18,519,h,bps,-1
-180,18,138,a,bps,36
-180,18,614,a,bps,28
+180,18,138,a,bps,34
+180,18,614,a,bps,26
 180,18,124,a,bps,23
 180,18,504,a,bps,14
 180,18,639,a,bps,13
 180,18,113,a,bps,12
 180,18,109,a,bps,11
-180,18,115,a,bps,9
+180,18,115,a,bps,10
 180,18,123,a,bps,8
 180,18,328,a,bps,7
 180,18,122,a,bps,6
@@ -12163,24 +12163,24 @@ fixture_id,gw,player_id,team_side,identifier,value
 180,18,119,a,bps,4
 180,18,125,a,bps,4
 180,18,129,a,bps,3
-180,18,130,a,bps,3
-180,18,525,h,defensive_contribution,13
+180,18,130,a,bps,1
+180,18,525,h,defensive_contribution,14
 180,18,522,h,defensive_contribution,10
 180,18,112,h,defensive_contribution,9
 180,18,503,h,defensive_contribution,9
-180,18,502,h,defensive_contribution,7
-180,18,514,h,defensive_contribution,5
+180,18,502,h,defensive_contribution,8
 180,18,516,h,defensive_contribution,5
 180,18,520,h,defensive_contribution,5
-180,18,401,h,defensive_contribution,4
+180,18,514,h,defensive_contribution,4
 180,18,519,h,defensive_contribution,4
+180,18,401,h,defensive_contribution,3
 180,18,498,h,defensive_contribution,3
 180,18,499,h,defensive_contribution,3
 180,18,515,h,defensive_contribution,1
 180,18,526,h,defensive_contribution,1
-180,18,614,a,defensive_contribution,16
+180,18,614,a,defensive_contribution,15
 180,18,127,a,defensive_contribution,14
-180,18,113,a,defensive_contribution,12
+180,18,113,a,defensive_contribution,13
 180,18,504,a,defensive_contribution,11
 180,18,138,a,defensive_contribution,8
 180,18,124,a,defensive_contribution,7
@@ -12189,6 +12189,6 @@ fixture_id,gw,player_id,team_side,identifier,value
 180,18,123,a,defensive_contribution,4
 180,18,115,a,defensive_contribution,3
 180,18,129,a,defensive_contribution,2
-180,18,130,a,defensive_contribution,2
 180,18,119,a,defensive_contribution,1
 180,18,122,a,defensive_contribution,1
+180,18,130,a,defensive_contribution,1
