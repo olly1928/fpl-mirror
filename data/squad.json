@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-31T03:17:48.992759+00:00",
+  "fetched_at": "2026-12-31T07:56:14.034626+00:00",
   "team_id": 790889,
   "entry_name": "Meeks Freeks",
   "manager": "Oliver Meiklejohn",
@@ -7,8 +7,8 @@
   "next_event": 19,
   "next_deadline": "2027-01-01T18:30:00Z",
   "preseason": false,
-  "overall_points": 1120,
-  "overall_rank": 840115,
+  "overall_points": 1116,
+  "overall_rank": 901048,
   "bank": 0.0,
   "squad_value": 101.3,
   "squad_selling_value": 998,
@@ -880,8 +880,8 @@
           "entry": 790889,
           "entry_name": "Meeks Freeks",
           "manager": "Oliver Meiklejohn",
-          "event_total": 102,
-          "total": 1120,
+          "event_total": 98,
+          "total": 1116,
           "is_me": true
         }
       ]
@@ -910,8 +910,8 @@
           "entry": 790889,
           "entry_name": "Meeks Freeks",
           "manager": "Oliver Meiklejohn",
-          "event_total": 102,
-          "total": 1120,
+          "event_total": 98,
+          "total": 1116,
           "is_me": true
         },
         {
@@ -970,8 +970,8 @@
           "entry": 790889,
           "entry_name": "Meeks Freeks",
           "manager": "Oliver Meiklejohn",
-          "event_total": 102,
-          "total": 1120,
+          "event_total": 98,
+          "total": 1116,
           "is_me": true
         },
         {
@@ -1000,8 +1000,8 @@
           "entry": 6758481,
           "entry_name": "chilli con Cairney",
           "manager": "Joe Raven",
-          "event_total": 45,
-          "total": 856,
+          "event_total": 43,
+          "total": 854,
           "is_me": false
         }
       ]
@@ -1009,7 +1009,7 @@
     {
       "id": 572297,
       "name": "Box 26/27",
-      "my_rank": 5,
+      "my_rank": 6,
       "my_last_rank": 13,
       "entries": 21,
       "standings_truncated_to": null,
@@ -1030,8 +1030,8 @@
           "entry": 2753182,
           "entry_name": "Daizen & Confused",
           "manager": "Jamie McGachy",
-          "event_total": 72,
-          "total": 1163,
+          "event_total": 70,
+          "total": 1161,
           "is_me": false
         },
         {
@@ -1056,16 +1056,6 @@
         },
         {
           "rank": 5,
-          "last_rank": 13,
-          "entry": 790889,
-          "entry_name": "Meeks Freeks",
-          "manager": "Oliver Meiklejohn",
-          "event_total": 102,
-          "total": 1120,
-          "is_me": true
-        },
-        {
-          "rank": 6,
           "last_rank": 4,
           "entry": 662743,
           "entry_name": "Haaland Globetroterz",
@@ -1073,6 +1063,16 @@
           "event_total": 60,
           "total": 1120,
           "is_me": false
+        },
+        {
+          "rank": 6,
+          "last_rank": 13,
+          "entry": 790889,
+          "entry_name": "Meeks Freeks",
+          "manager": "Oliver Meiklejohn",
+          "event_total": 98,
+          "total": 1116,
+          "is_me": true
         },
         {
           "rank": 7,
@@ -1190,8 +1190,8 @@
           "entry": 1335880,
           "entry_name": "The Szo Show",
           "manager": "Chris Stern",
-          "event_total": 68,
-          "total": 1022,
+          "event_total": 64,
+          "total": 1018,
           "is_me": false
         },
         {
@@ -1200,8 +1200,8 @@
           "entry": 2527602,
           "entry_name": "Peak Roy Hodgson FC",
           "manager": "Andrew Hayes",
-          "event_total": 76,
-          "total": 978,
+          "event_total": 74,
+          "total": 976,
           "is_me": false
         },
         {
@@ -1250,8 +1250,8 @@
           "entry": 790889,
           "entry_name": "Meeks Freeks",
           "manager": "Oliver Meiklejohn",
-          "event_total": 102,
-          "total": 1120,
+          "event_total": 98,
+          "total": 1116,
           "is_me": true
         },
         {
@@ -1270,8 +1270,8 @@
           "entry": 5887119,
           "entry_name": "You Araujo",
           "manager": "Finn Meredith",
-          "event_total": 36,
-          "total": 1074,
+          "event_total": 34,
+          "total": 1072,
           "is_me": false
         },
         {
@@ -1330,8 +1330,8 @@
           "entry": 790889,
           "entry_name": "Meeks Freeks",
           "manager": "Oliver Meiklejohn",
-          "event_total": 102,
-          "total": 1120,
+          "event_total": 98,
+          "total": 1116,
           "is_me": true
         },
         {
