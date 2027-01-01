@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-31T19:20:14.128616+00:00",
+  "fetched_at": "2027-01-01T01:04:37.538091+00:00",
   "team_id": 790889,
   "entry_name": "Meeks Freeks",
   "manager": "Oliver Meiklejohn",
@@ -8,12 +8,12 @@
   "next_deadline": "2027-01-01T18:30:00Z",
   "preseason": false,
   "overall_points": 1116,
-  "overall_rank": 921213,
+  "overall_rank": 921214,
   "bank": 0.0,
   "squad_value": 101.3,
-  "squad_selling_value": 998,
-  "squad_market_value": 1012,
-  "available_budget": 998,
+  "squad_selling_value": 999,
+  "squad_market_value": 1013,
+  "available_budget": 999,
   "notes": [
     "FREE TRANSFERS: ESTIMATE ONLY — the FPL API does not expose free transfers. Derived from transfer history assuming 1 earned per gameweek, banked to a maximum of 5, with wildcard/free-hit weeks not consuming any. Confirm on the FPL site before making transfer decisions.",
     "SELLING PRICES: DERIVED, not fetched — and they are the numbers to do transfer maths with, not 'now_cost'. Purchase price comes from one of two sources, recorded per player in selling_prices[id].source: 'transfer' means element_in_cost on the most recent non-Free-Hit transfer that brought the player in, which is literally what was paid; 'initial_squad' means the player has been held since GW1 and the purchase price is bootstrap-static's now_cost minus cost_change_start, which is the GW1 price because pre-season prices are static. Selling price is then the full fall, or the purchase price plus half of any rise rounded down. 4 from a transfer record, 11 derived from the initial squad — the latter assume the player was never sold and re-bought. Free Hit transfers are excluded; wildcard transfers count.",
@@ -1414,7 +1414,7 @@
       "full_name": "Tarik Muharemović",
       "team": "LEE",
       "pos": "DEF",
-      "now_cost": 5.5,
+      "now_cost": 5.6,
       "multiplier": 1,
       "is_captain": false,
       "is_vice_captain": false,
@@ -1648,9 +1648,9 @@
       "suspect": false
     },
     "334": {
-      "now_cost": 55,
+      "now_cost": 56,
       "purchase": 54,
-      "selling": 54,
+      "selling": 55,
       "source": "transfer",
       "bought_event": 16,
       "suspect": false
