@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2027-01-01T23:04:42.693252+00:00",
+  "fetched_at": "2027-01-02T04:21:22.458804+00:00",
   "team_id": 790889,
   "entry_name": "Meeks Freeks",
   "manager": "Oliver Meiklejohn",
@@ -203,7 +203,7 @@
     {
       "event": 19,
       "points": 14,
-      "overall_rank": 921212,
+      "overall_rank": 814357,
       "rank": 1415572,
       "transfers": 1,
       "transfer_cost": 0,
@@ -1492,7 +1492,7 @@
       "full_name": "Florian Wirtz",
       "team": "LIV",
       "pos": "MID",
-      "now_cost": 8.1,
+      "now_cost": 8.2,
       "multiplier": 1,
       "is_captain": false,
       "is_vice_captain": true,
@@ -1628,7 +1628,7 @@
       "full_name": "James Hill",
       "team": "BOU",
       "pos": "DEF",
-      "now_cost": 6.0,
+      "now_cost": 5.9,
       "multiplier": 0,
       "is_captain": false,
       "is_vice_captain": false,
@@ -1699,9 +1699,9 @@
       "suspect": false
     },
     "366": {
-      "now_cost": 81,
+      "now_cost": 82,
       "purchase": 80,
-      "selling": 80,
+      "selling": 81,
       "source": "transfer",
       "bought_event": 15,
       "suspect": false
@@ -1763,9 +1763,9 @@
       "suspect": false
     },
     "60": {
-      "now_cost": 60,
+      "now_cost": 59,
       "purchase": 58,
-      "selling": 59,
+      "selling": 58,
       "source": "transfer",
       "bought_event": 15,
       "suspect": false

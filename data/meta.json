@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2027-01-01T23:04:45+00:00",
+  "fetched_at": "2027-01-02T04:21:24+00:00",
   "season": "2026/27",
   "preseason": false,
   "current_event": 19,
@@ -568,8 +568,8 @@
       "data_checked": false,
       "is_current": true,
       "is_next": false,
-      "average_entry_score": 0,
-      "highest_score": null,
+      "average_entry_score": 5,
+      "highest_score": 65,
       "most_captained": 411,
       "most_selected": 411,
       "chip_plays": [
@@ -1082,7 +1082,7 @@
   "warnings": [],
   "components": {
     "build_fpl": {
-      "last_run_at": "2027-01-01T23:04:45+00:00",
+      "last_run_at": "2027-01-02T04:21:24+00:00",
       "expected_interval_minutes": 60,
       "stale_after_minutes": 120,
       "stale": false
@@ -1094,19 +1094,19 @@
       "stale": false
     },
     "build_player_history": {
-      "last_run_at": "2027-01-01T23:04:41+00:00",
+      "last_run_at": "2027-01-02T04:21:21+00:00",
       "expected_interval_minutes": 60,
       "stale_after_minutes": 120,
       "stale": false
     },
     "build_snapshots": {
-      "last_run_at": "2027-01-01T23:04:41+00:00",
+      "last_run_at": "2027-01-02T04:21:21+00:00",
       "expected_interval_minutes": 60,
       "stale_after_minutes": 120,
       "stale": false
     },
     "build_squad": {
-      "last_run_at": "2027-01-01T23:04:44+00:00",
+      "last_run_at": "2027-01-02T04:21:24+00:00",
       "expected_interval_minutes": 60,
       "stale_after_minutes": 120,
       "stale": false

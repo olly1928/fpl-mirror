@@ -1,4 +1,4 @@
-# season=2026/27 preseason=False next_gw=20 deadline=2027-01-05T18:00:00Z players=695 fetched=2027-01-01T23:04:45+00:00
+# season=2026/27 preseason=False next_gw=20 deadline=2027-01-05T18:00:00Z players=695 fetched=2027-01-02T04:21:24+00:00
 # One row per fixture per player per stat, flattened from fixtures[].stats.
 # team_side: h=home side, a=away side. Empty until fixtures are played.
 # Unlike the other append-only files this one is rebuilt each run, so FPL's later bonus-point and stat corrections are picked up.
@@ -12713,12 +12713,12 @@ fixture_id,gw,player_id,team_side,identifier,value
 186,19,226,a,saves,3
 186,19,346,h,bonus,3
 186,19,339,h,bonus,2
-186,19,243,a,bonus,1
+186,19,243,a,bonus,2
 186,19,346,h,bps,41
 186,19,339,h,bps,32
 186,19,336,h,bps,26
 186,19,345,h,bps,24
-186,19,330,h,bps,20
+186,19,330,h,bps,18
 186,19,338,h,bps,15
 186,19,334,h,bps,14
 186,19,598,h,bps,12
@@ -12730,21 +12730,21 @@ fixture_id,gw,player_id,team_side,identifier,value
 186,19,329,h,bps,3
 186,19,347,h,bps,3
 186,19,260,h,bps,-1
-186,19,243,a,bps,31
-186,19,239,a,bps,14
+186,19,243,a,bps,32
+186,19,239,a,bps,16
 186,19,244,a,bps,10
-186,19,226,a,bps,8
 186,19,238,a,bps,7
 186,19,231,a,bps,6
 186,19,246,a,bps,6
+186,19,226,a,bps,5
 186,19,236,a,bps,4
 186,19,232,a,bps,3
 186,19,242,a,bps,3
-186,19,209,a,bps,2
+186,19,209,a,bps,1
 186,19,229,a,bps,1
 186,19,249,a,bps,-1
 186,19,233,a,bps,-3
-186,19,230,a,bps,-6
+186,19,230,a,bps,-5
 186,19,338,h,defensive_contribution,11
 186,19,334,h,defensive_contribution,9
 186,19,330,h,defensive_contribution,8
@@ -12765,8 +12765,8 @@ fixture_id,gw,player_id,team_side,identifier,value
 186,19,232,a,defensive_contribution,8
 186,19,233,a,defensive_contribution,8
 186,19,244,a,defensive_contribution,5
+186,19,230,a,defensive_contribution,4
 186,19,246,a,defensive_contribution,4
-186,19,230,a,defensive_contribution,3
 186,19,231,a,defensive_contribution,3
 186,19,236,a,defensive_contribution,2
 186,19,209,a,defensive_contribution,1
