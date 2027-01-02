@@ -59,9 +59,9 @@
     ]
   },
   "build_odds": {
-    "last_run_at": "2027-01-02T07:51:33+00:00",
+    "last_run_at": "2027-01-02T18:59:09+00:00",
     "expected_interval_minutes": 360,
     "warnings": [],
-    "rows": 19
+    "rows": 14
   }
 }
